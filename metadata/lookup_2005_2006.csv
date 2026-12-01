@@ -1,0 +1,158 @@
+code,label,Variable Name,Data File Name,Data File Description
+PFQ054,Need special equipment to walk,PFQ054,PFQ_D,Physical Functioning
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_D,Glycohemoglobin
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_D,Immunization
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_D,Physical Functioning
+FSD151,HH Emergency food received,FSD151,FSQ_D,Food Security
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_D,Medical Conditions
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_D,Blood Pressure
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_D,Physical Functioning
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_D,Weight History
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_D,Medical Conditions
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_D,Current Health Status
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_D,Albumin & Creatinine - Urine
+MCQ140,Trouble seeing even with glass/contacts,MCQ140,MCQ_D,Medical Conditions
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_D,Current Health Status
+LBXBCD,Cadmium (ug/L),LBXBCD,PbCd_D,"Cadmium, Lead, & Total Mercury - Blood"
+LBDEONO,Eosinophils number,LBDEONO,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+FSDAD,Adult food security category,FSDAD,FSQ_D,Food Security
+BPQ150D,Had cigarettes in the past 30 minutes?,BPQ150D,BPX_D,Blood Pressure
+BMXHT,Standing Height (cm),BMXHT,BMX_D,Body Measures
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_D,Medical Conditions
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_D,Demographic Variables & Sample Weights
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_D,Kidney Conditions - Urology
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_D,Demographic Variables & Sample Weights
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_D,Smoking - Cigarette Use
+WHQ150,Age when heaviest weight,WHQ150,WHQ_D,Weight History
+INDFMPIR,Family PIR,INDFMPIR,DEMO_D,Demographic Variables & Sample Weights
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_D,Kidney Conditions - Urology
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+RDQ070,Wheezing or whistling in chest - past yr,RDQ070,RDQ_D,Respiratory Health
+LBXMC,MCHC (g/dL),LBXMC,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+LBDMONO,Monocyte number,LBDMONO,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+HOD050,Number of rooms in home,HOD050,HOQ_D,Housing Characteristics
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_D,Medical Conditions
+HSQ490,inactive days due to phys./mental hlth,HSQ490,HSQ_D,Current Health Status
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_D,Demographic Variables & Sample Weights
+WHD010,Current Self-reported height (inches),WHD010,WHQ_D,Weight History
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_D,Current Health Status
+FSDHH,Household food security category,FSDHH,FSQ_D,Food Security
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+HSQ470,no. of days physical health was not good,HSQ470,HSQ_D,Current Health Status
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+DIQ050,Taking insulin now,DIQ050,DIQ_D,Diabetes
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+HSD010,General health condition,HSD010,HSQ_D,Current Health Status
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_D,Medical Conditions
+HUQ010,General health condition,HUQ010,HUQ_D,Hospital Utilization & Access to Care
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_D,Kidney Conditions - Urology
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_D,Hepatitis A Antibody
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_D,Medical Conditions
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_D,Smoking - Cigarette Use
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_D,Medical Conditions
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_D,Diabetes
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_D,Demographic Variables & Sample Weights
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_D,Housing Characteristics
+BPXPTY,Pulse type:,BPXPTY,BPX_D,Blood Pressure
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_D,Kidney Conditions - Urology
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_D,Demographic Variables & Sample Weights
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_D,Cholesterol - Total
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_D,Blood Pressure
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_D,Immunization
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_D,Current Health Status
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_D,Kidney Conditions - Urology
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_D,Diabetes
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_D,Health Insurance
+HUQ050,#Times received healthcare over past yr,HUQ050,HUQ_D,Hospital Utilization & Access to Care
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_D,Blood Pressure
+DBQ700,How healthy is the diet,DBQ700,DBQ_D,Diet Behavior & Nutrition
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_D,Blood Pressure
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_D,Blood Pressure
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_D,Weight History
+DBQ229,Regular milk drinker,DBQ229,DBQ_D,Diet Behavior & Nutrition
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_D,Occupation
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_D,Albumin & Creatinine - Urine
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_D,Hospital Utilization & Access to Care
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_D,Weight History
+BPQ150B,Had alcohol in the past 30 minutes?,BPQ150B,BPX_D,Blood Pressure
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_D,Medical Conditions
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_D,Blood Pressure
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_D,Hospital Utilization & Access to Care
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_D,Weight History
+WHQ030,How do you consider your weight,WHQ030,WHQ_D,Weight History
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_D,Blood Pressure
+FSD032B,HH Food didn't last,FSD032B,FSQ_D,Food Security
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_D,Demographic Variables & Sample Weights
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_D,Medical Conditions
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+BPQ150A,Had food in the past 30 minutes?,BPQ150A,BPX_D,Blood Pressure
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_D,Alcohol Use
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_D,Hospital Utilization & Access to Care
+LBDBANO,Basophils number,LBDBANO,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_D,Medical Conditions
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_D,Blood Pressure
+MIALANG,Language of MEC Interview,MIALANG,DEMO_D,Demographic Variables & Sample Weights
+FSD032A,HH Worried run out of food,FSD032A,FSQ_D,Food Security
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_D,Physical Functioning
+FIALANG,Language of Family Interview,FIALANG,DEMO_D,Demographic Variables & Sample Weights
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_D,Weight History
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_D,Body Measures
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_D,Medical Conditions
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_D,Blood Pressure
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_D,Medical Conditions
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_D,Medical Conditions
+BMXWT,Weight (kg),BMXWT,BMX_D,Body Measures
+SMD410,Does anyone smoke in the home,SMD410,SMQFAM_D,Smoking - Household Smokers
+LBXBPB,Lead (ug/dL),LBXBPB,PbCd_D,"Cadmium, Lead, & Total Mercury - Blood"
+DMDMARTL,Marital Status,DMDMARTL,DEMO_D,Demographic Variables & Sample Weights
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_D,Alcohol Use
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+OCD150,Type of work done last week,OCD150,OCQ_D,Occupation
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_D,Medical Conditions
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_D,Medical Conditions
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_D,Medical Conditions
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_D,Physical Activity
+RDQ140,Had dry cough at night in past year,RDQ140,RDQ_D,Respiratory Health
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_D,Body Measures
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_D,Diabetes
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PbCd_D,"Cadmium, Lead, & Total Mercury - Blood"
+LBXHCT,Hematocrit (%),LBXHCT,CBC_D,Complete Blood Count with 5-Part Differential - Whole Blood
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_D,Blood Pressure & Cholesterol
+HSQ480,no. of days mental health was not good,HSQ480,HSQ_D,Current Health Status
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_D,Blood Pressure & Cholesterol
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_D,Diet Behavior & Nutrition
+RIAGENDR,Gender,RIAGENDR,DEMO_D,Demographic Variables & Sample Weights
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_D,Demographic Variables & Sample Weights
+BPQ150C,Had coffee in the past 30 minutes?,BPQ150C,BPX_D,Blood Pressure
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_D,Current Health Status
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_D,Kidney Conditions - Urology
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_D,Hepatitis B Surface Antibody
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_D,Blood Pressure
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_D,Food Security
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_D,Body Measures
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_D,Current Health Status
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_D,Body Measures
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_D,Weight History
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_D,Physical Functioning
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_D,Medical Conditions
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_D,Medical Conditions
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_D,Blood Pressure
+HIQ011,Covered by health insurance,HIQ011,HIQ_D,Health Insurance
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_D,Demographic Variables & Sample Weights
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_D,Cholesterol - HDL
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_D,Demographic Variables & Sample Weights
+DIQ180,Had blood tested past three years,DIQ180,DIQ_D,Diabetes
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_D,Body Measures
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_D,Demographic Variables & Sample Weights
+SIALANG,Language of SP Interview,SIALANG,DEMO_D,Demographic Variables & Sample Weights
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_D,Hospital Utilization & Access to Care
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_D,Body Measures
