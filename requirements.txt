@@ -1,2 +1,12 @@
+# Basic Python Packages
 numpy
 pandas
+
+# For FT-Transformer code
+rtdl_revisiting_models
+torch
+scipy
+scikit-learn
+tqdm
+ipykernel
+
