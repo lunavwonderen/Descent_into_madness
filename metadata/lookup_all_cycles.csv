@@ -1,0 +1,726 @@
+code,label,Variable Name,Data File Name,cycle
+PFQ054,Need special equipment to walk,PFQ054,PFQ_D,D
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_D,D
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_D,D
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_D,D
+FSD151,HH Emergency food received,FSD151,FSQ_D,D
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_D,D
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_D,D
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_D,D
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_D,D
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_D,D
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_D,D
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_D,D
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_D,D
+LBXBCD,Cadmium (ug/L),LBXBCD,PbCd_D,D
+LBDEONO,Eosinophils number,LBDEONO,CBC_D,D
+FSDAD,Adult food security category,FSDAD,FSQ_D,D
+BMXHT,Standing Height (cm),BMXHT,BMX_D,D
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_D,D
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_D,D
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_D,D
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_D,D
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_D,D
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_D,D
+WHQ150,Age when heaviest weight,WHQ150,WHQ_D,D
+INDFMPIR,Family PIR,INDFMPIR,DEMO_D,D
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_D,D
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_D,D
+LBXMC,MCHC (g/dL),LBXMC,CBC_D,D
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_D,D
+LBDMONO,Monocyte number,LBDMONO,CBC_D,D
+HOD050,Number of rooms in home,HOD050,HOQ_D,D
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_D,D
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_D,D
+WHD010,Current Self-reported height (inches),WHD010,WHQ_D,D
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_D,D
+FSDHH,Household food security category,FSDHH,FSQ_D,D
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_D,D
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_D,D
+DIQ050,Taking insulin now,DIQ050,DIQ_D,D
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_D,D
+HSD010,General health condition,HSD010,HSQ_D,D
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_D,D
+HUQ010,General health condition,HUQ010,HUQ_D,D
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_D,D
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_D,D
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_D,D
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_D,D
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_D,D
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_D,D
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_D,D
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_D,D
+BPXPTY,Pulse type:,BPXPTY,BPX_D,D
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_D,D
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_D,D
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_D,D
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_D,D
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_D,D
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_D,D
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_D,D
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_D,D
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_D,D
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_D,D
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_D,D
+DBQ700,How healthy is the diet,DBQ700,DBQ_D,D
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_D,D
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_D,D
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_D,D
+DBQ229,Regular milk drinker,DBQ229,DBQ_D,D
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_D,D
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_D,D
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_D,D
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_D,D
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_D,D
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_D,D
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_D,D
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_D,D
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_D,D
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_D,D
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_D,D
+WHQ030,How do you consider your weight,WHQ030,WHQ_D,D
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_D,D
+FSD032B,HH Food didn't last,FSD032B,FSQ_D,D
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_D,D
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_D,D
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_D,D
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_D,D
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_D,D
+LBDBANO,Basophils number,LBDBANO,CBC_D,D
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_D,D
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_D,D
+MIALANG,Language of MEC Interview,MIALANG,DEMO_D,D
+FSD032A,HH Worried run out of food,FSD032A,FSQ_D,D
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_D,D
+FIALANG,Language of Family Interview,FIALANG,DEMO_D,D
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_D,D
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_D,D
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_D,D
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_D,D
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_D,D
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_D,D
+BMXWT,Weight (kg),BMXWT,BMX_D,D
+LBXBPB,Lead (ug/dL),LBXBPB,PbCd_D,D
+DMDMARTL,Marital Status,DMDMARTL,DEMO_D,D
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_D,D
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_D,D
+OCD150,Type of work done last week,OCD150,OCQ_D,D
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_D,D
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_D,D
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_D,D
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_D,D
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_D,D
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_D,D
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_D,D
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_D,D
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_D,D
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PbCd_D,D
+LBXHCT,Hematocrit (%),LBXHCT,CBC_D,D
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_D,D
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_D,D
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_D,D
+RIAGENDR,Gender,RIAGENDR,DEMO_D,D
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_D,D
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_D,D
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_D,D
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_D,D
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_D,D
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_D,D
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_D,D
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_D,D
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_D,D
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_D,D
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_D,D
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_D,D
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_D,D
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_D,D
+HIQ011,Covered by health insurance,HIQ011,HIQ_D,D
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_D,D
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_D,D
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_D,D
+DIQ180,Had blood tested past three years,DIQ180,DIQ_D,D
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_D,D
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_D,D
+SIALANG,Language of SP Interview,SIALANG,DEMO_D,D
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_D,D
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_D,D
+PFQ054,Need special equipment to walk,PFQ054,PFQ_E,E
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_E,E
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_E,E
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_E,E
+FSD151,HH Emergency food received,FSD151,FSQ_E,E
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_E,E
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_E,E
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_E,E
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_E,E
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_E,E
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_E,E
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_E,E
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_E,E
+LBXBCD,Cadmium (ug/L),LBXBCD,PbCd_E,E
+LBDEONO,Eosinophils number,LBDEONO,CBC_E,E
+FSDAD,Adult food security category,FSDAD,FSQ_E,E
+BMXHT,Standing Height (cm),BMXHT,BMX_E,E
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_E,E
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_E,E
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_E,E
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_E,E
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_E,E
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_E,E
+WHQ150,Age when heaviest weight,WHQ150,WHQ_E,E
+INDFMPIR,Family PIR,INDFMPIR,DEMO_E,E
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_E,E
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_E,E
+LBXMC,MCHC (g/dL),LBXMC,CBC_E,E
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_E,E
+LBDMONO,Monocyte number,LBDMONO,CBC_E,E
+HOD050,Number of rooms in home,HOD050,HOQ_E,E
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_E,E
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_E,E
+WHD010,Current Self-reported height (inches),WHD010,WHQ_E,E
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_E,E
+FSDHH,Household food security category,FSDHH,FSQ_E,E
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_E,E
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_E,E
+DIQ050,Taking insulin now,DIQ050,DIQ_E,E
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_E,E
+HSD010,General health condition,HSD010,HSQ_E,E
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_E,E
+HUQ010,General health condition,HUQ010,HUQ_E,E
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_E,E
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_E,E
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_E,E
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_E,E
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_E,E
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_E,E
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_E,E
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_E,E
+BPXPTY,Pulse type:,BPXPTY,BPX_E,E
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_E,E
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_E,E
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_E,E
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_E,E
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_E,E
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_E,E
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_E,E
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_E,E
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_E,E
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_E,E
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_E,E
+DBQ700,How healthy is the diet,DBQ700,DBQ_E,E
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_E,E
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_E,E
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_E,E
+DBQ229,Regular milk drinker,DBQ229,DBQ_E,E
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_E,E
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_E,E
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_E,E
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_E,E
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_E,E
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_E,E
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_E,E
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_E,E
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_E,E
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_E,E
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_E,E
+WHQ030,How do you consider your weight,WHQ030,WHQ_E,E
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_E,E
+FSD032B,HH Food didn't last,FSD032B,FSQ_E,E
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_E,E
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_E,E
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_E,E
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_E,E
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_E,E
+LBDBANO,Basophils number,LBDBANO,CBC_E,E
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_E,E
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_E,E
+MIALANG,Language of MEC Interview,MIALANG,DEMO_E,E
+FSD032A,HH Worried run out of food,FSD032A,FSQ_E,E
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_E,E
+FIALANG,Language of Family Interview,FIALANG,DEMO_E,E
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_E,E
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_E,E
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_E,E
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_E,E
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_E,E
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_E,E
+BMXWT,Weight (kg),BMXWT,BMX_E,E
+LBXBPB,Lead (ug/dL),LBXBPB,PbCd_E,E
+DMDMARTL,Marital Status,DMDMARTL,DEMO_E,E
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_E,E
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_E,E
+OCD150,Type of work done last week,OCD150,OCQ_E,E
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_E,E
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_E,E
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_E,E
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_E,E
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_E,E
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_E,E
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_E,E
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_E,E
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_E,E
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PbCd_E,E
+LBXHCT,Hematocrit (%),LBXHCT,CBC_E,E
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_E,E
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_E,E
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_E,E
+RIAGENDR,Gender,RIAGENDR,DEMO_E,E
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_E,E
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_E,E
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_E,E
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_E,E
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_E,E
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_E,E
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_E,E
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_E,E
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_E,E
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_E,E
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_E,E
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_E,E
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_E,E
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_E,E
+HIQ011,Covered by health insurance,HIQ011,HIQ_E,E
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_E,E
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_E,E
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_E,E
+DIQ180,Had blood tested past three years,DIQ180,DIQ_E,E
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_E,E
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_E,E
+SIALANG,Language of SP Interview,SIALANG,DEMO_E,E
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_E,E
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_E,E
+PFQ054,Need special equipment to walk,PFQ054,PFQ_F,F
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_F,F
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_F,F
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_F,F
+FSD151,HH Emergency food received,FSD151,FSQ_F,F
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_F,F
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_F,F
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_F,F
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_F,F
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_F,F
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_F,F
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_F,F
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_F,F
+LBXBCD,Cadmium (ug/L),LBXBCD,PbCd_F,F
+LBDEONO,Eosinophils number,LBDEONO,CBC_F,F
+FSDAD,Adult food security category,FSDAD,FSQ_F,F
+BMXHT,Standing Height (cm),BMXHT,BMX_F,F
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_F,F
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_F,F
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_F,F
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_F,F
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_F,F
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_F,F
+WHQ150,Age when heaviest weight,WHQ150,WHQ_F,F
+INDFMPIR,Family PIR,INDFMPIR,DEMO_F,F
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_F,F
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_F,F
+LBXMC,MCHC (g/dL),LBXMC,CBC_F,F
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_F,F
+LBDMONO,Monocyte number,LBDMONO,CBC_F,F
+HOD050,Number of rooms in home,HOD050,HOQ_F,F
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_F,F
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_F,F
+WHD010,Current Self-reported height (inches),WHD010,WHQ_F,F
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_F,F
+FSDHH,Household food security category,FSDHH,FSQ_F,F
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_F,F
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_F,F
+DIQ050,Taking insulin now,DIQ050,DIQ_F,F
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_F,F
+HSD010,General health condition,HSD010,HSQ_F,F
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_F,F
+HUQ010,General health condition,HUQ010,HUQ_F,F
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_F,F
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_F,F
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_F,F
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_F,F
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_F,F
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_F,F
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_F,F
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_F,F
+BPXPTY,Pulse type:,BPXPTY,BPX_F,F
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_F,F
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_F,F
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_F,F
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_F,F
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_F,F
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_F,F
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_F,F
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_F,F
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_F,F
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_F,F
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_F,F
+DBQ700,How healthy is the diet,DBQ700,DBQ_F,F
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_F,F
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_F,F
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_F,F
+DBQ229,Regular milk drinker,DBQ229,DBQ_F,F
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_F,F
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_F,F
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_F,F
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_F,F
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_F,F
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_F,F
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_F,F
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_F,F
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_F,F
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_F,F
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_F,F
+WHQ030,How do you consider your weight,WHQ030,WHQ_F,F
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_F,F
+FSD032B,HH Food didn't last,FSD032B,FSQ_F,F
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_F,F
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_F,F
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_F,F
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_F,F
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_F,F
+LBDBANO,Basophils number,LBDBANO,CBC_F,F
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_F,F
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_F,F
+MIALANG,Language of MEC Interview,MIALANG,DEMO_F,F
+FSD032A,HH Worried run out of food,FSD032A,FSQ_F,F
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_F,F
+FIALANG,Language of Family Interview,FIALANG,DEMO_F,F
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_F,F
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_F,F
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_F,F
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_F,F
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_F,F
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_F,F
+BMXWT,Weight (kg),BMXWT,BMX_F,F
+LBXBPB,Lead (ug/dL),LBXBPB,PbCd_F,F
+DMDMARTL,Marital Status,DMDMARTL,DEMO_F,F
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_F,F
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_F,F
+OCD150,Type of work done last week,OCD150,OCQ_F,F
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_F,F
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_F,F
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_F,F
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_F,F
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_F,F
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_F,F
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_F,F
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_F,F
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_F,F
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PbCd_F,F
+LBXHCT,Hematocrit (%),LBXHCT,CBC_F,F
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_F,F
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_F,F
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_F,F
+RIAGENDR,Gender,RIAGENDR,DEMO_F,F
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_F,F
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_F,F
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_F,F
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_F,F
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_F,F
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_F,F
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_F,F
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_F,F
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_F,F
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_F,F
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_F,F
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_F,F
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_F,F
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_F,F
+HIQ011,Covered by health insurance,HIQ011,HIQ_F,F
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_F,F
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_F,F
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_F,F
+DIQ180,Had blood tested past three years,DIQ180,DIQ_F,F
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_F,F
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_F,F
+SIALANG,Language of SP Interview,SIALANG,DEMO_F,F
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_F,F
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_F,F
+PFQ054,Need special equipment to walk,PFQ054,PFQ_G,G
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_G,G
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_G,G
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_G,G
+FSD151,HH Emergency food received,FSD151,FSQ_G,G
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_G,G
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_G,G
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_G,G
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_G,G
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_G,G
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_G,G
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_G,G
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_G,G
+LBXBCD,Cadmium (ug/L),LBXBCD,PbCd_G,G
+LBDEONO,Eosinophils number,LBDEONO,CBC_G,G
+FSDAD,Adult food security category,FSDAD,FSQ_G,G
+BMXHT,Standing Height (cm),BMXHT,BMX_G,G
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_G,G
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_G,G
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_G,G
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_G,G
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_G,G
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_G,G
+WHQ150,Age when heaviest weight,WHQ150,WHQ_G,G
+INDFMPIR,Family PIR,INDFMPIR,DEMO_G,G
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_G,G
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_G,G
+LBXMC,MCHC (g/dL),LBXMC,CBC_G,G
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_G,G
+LBDMONO,Monocyte number,LBDMONO,CBC_G,G
+HOD050,Number of rooms in home,HOD050,HOQ_G,G
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_G,G
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_G,G
+WHD010,Current Self-reported height (inches),WHD010,WHQ_G,G
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_G,G
+FSDHH,Household food security category,FSDHH,FSQ_G,G
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_G,G
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_G,G
+DIQ050,Taking insulin now,DIQ050,DIQ_G,G
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_G,G
+HSD010,General health condition,HSD010,HSQ_G,G
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_G,G
+HUQ010,General health condition,HUQ010,HUQ_G,G
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_G,G
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_G,G
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_G,G
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_G,G
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_G,G
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_G,G
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_G,G
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_G,G
+BPXPTY,Pulse type:,BPXPTY,BPX_G,G
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_G,G
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_G,G
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_G,G
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_G,G
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_G,G
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_G,G
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_G,G
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_G,G
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_G,G
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_G,G
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_G,G
+DBQ700,How healthy is the diet,DBQ700,DBQ_G,G
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_G,G
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_G,G
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_G,G
+DBQ229,Regular milk drinker,DBQ229,DBQ_G,G
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_G,G
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_G,G
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_G,G
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_G,G
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_G,G
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_G,G
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_G,G
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_G,G
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_G,G
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_G,G
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_G,G
+WHQ030,How do you consider your weight,WHQ030,WHQ_G,G
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_G,G
+FSD032B,HH Food didn't last,FSD032B,FSQ_G,G
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_G,G
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_G,G
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_G,G
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_G,G
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_G,G
+LBDBANO,Basophils number,LBDBANO,CBC_G,G
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_G,G
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_G,G
+MIALANG,Language of MEC Interview,MIALANG,DEMO_G,G
+FSD032A,HH Worried run out of food,FSD032A,FSQ_G,G
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_G,G
+FIALANG,Language of Family Interview,FIALANG,DEMO_G,G
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_G,G
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_G,G
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_G,G
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_G,G
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_G,G
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_G,G
+BMXWT,Weight (kg),BMXWT,BMX_G,G
+LBXBPB,Lead (ug/dL),LBXBPB,PbCd_G,G
+DMDMARTL,Marital Status,DMDMARTL,DEMO_G,G
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_G,G
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_G,G
+OCD150,Type of work done last week,OCD150,OCQ_G,G
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_G,G
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_G,G
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_G,G
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_G,G
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_G,G
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_G,G
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_G,G
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_G,G
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_G,G
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PbCd_G,G
+LBXHCT,Hematocrit (%),LBXHCT,CBC_G,G
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_G,G
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_G,G
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_G,G
+RIAGENDR,Gender,RIAGENDR,DEMO_G,G
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_G,G
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_G,G
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_G,G
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_G,G
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_G,G
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_G,G
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_G,G
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_G,G
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_G,G
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_G,G
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_G,G
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_G,G
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_G,G
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_G,G
+HIQ011,Covered by health insurance,HIQ011,HIQ_G,G
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_G,G
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_G,G
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_G,G
+DIQ180,Had blood tested past three years,DIQ180,DIQ_G,G
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_G,G
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_G,G
+SIALANG,Language of SP Interview,SIALANG,DEMO_G,G
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_G,G
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_G,G
+PFQ054,Need special equipment to walk,PFQ054,PFQ_H,H
+LBXGH,Glycohemoglobin:(%),LBXGH,GHB_H,H
+IMQ020,Received hepatitis B 3 dose series,IMQ020,IMQ_H,H
+PFQ057,Experience confusion/memory problems,PFQ057,PFQ_H,H
+FSD151,HH Emergency food received,FSD151,FSQ_H,H
+MCQ300A,Close relative had heart attack?,MCQ300A,MCQ_H,H
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPXSY3,BPX_H,H
+PFQ090,Require special healthcare equipment,PFQ090,PFQ_H,H
+WHD140,Self-reported greatest weight(pounds),WHD140,WHQ_H,H
+MCQ300C,Close relative had diabetes?,MCQ300C,MCQ_H,H
+HSQ571,SP donated blood in past 12 months?,HSQ571,HSQ_H,H
+URXCRS,"Creatinine, urine (umol/L)",URXCRS,ALB_CR_H,H
+HSQ520,"SP have flu, pneumonia, ear infection?",HSQ520,HSQ_H,H
+LBXBCD,Cadmium (ug/L),LBXBCD,PBCD_H,H
+LBDEONO,Eosinophils number,LBDEONO,CBC_H,H
+FSDAD,Adult food security category,FSDAD,FSQ_H,H
+BMXHT,Standing Height (cm),BMXHT,BMX_H,H
+MCQ160L,Ever told you had any liver condition,MCQ160L,MCQ_H,H
+DMDHREDU,HH Ref Person Education Level,DMDHREDU,DEMO_H,H
+KIQ044,Urinated before reaching the toilet,KIQ044,KIQ_U_H,H
+DMDHHSIZ,Total number of people in the Household,DMDHHSIZ,DEMO_H,H
+LBXMPSI,Mean platelet volume (fL),LBXMPSI,CBC_H,H
+SMAQUEX2,Questionnaire Mode Flag,SMAQUEX2,SMQ_H,H
+WHQ150,Age when heaviest weight,WHQ150,WHQ_H,H
+INDFMPIR,Family PIR,INDFMPIR,DEMO_H,H
+KIQ022,Ever told you had weak/failing kidneys,KIQ022,KIQ_U_H,H
+LBDNENO,Segmented neutrophils number,LBDNENO,CBC_H,H
+LBXMC,MCHC (g/dL),LBXMC,CBC_H,H
+LBXRDW,Red cell distribution width (%),LBXRDW,CBC_H,H
+LBDMONO,Monocyte number,LBDMONO,CBC_H,H
+HOD050,Number of rooms in home,HOD050,HOQ_H,H
+MCQ080,Doctor ever said you were overweight,MCQ080,MCQ_H,H
+DMDFMSIZ,Total number of people in the Family,DMDFMSIZ,DEMO_H,H
+WHD010,Current Self-reported height (inches),WHD010,WHQ_H,H
+HSQ590,Blood ever tested for HIV virus?,HSQ590,HSQ_H,H
+FSDHH,Household food security category,FSDHH,FSQ_H,H
+LBXWBCSI,White blood cell count (SI),LBXWBCSI,CBC_H,H
+LBXBAPCT,Basophils percent (%),LBXBAPCT,CBC_H,H
+DIQ050,Taking insulin now,DIQ050,DIQ_H,H
+LBXMCHSI,Mean cell hemoglobin (pg),LBXMCHSI,CBC_H,H
+HSD010,General health condition,HSD010,HSQ_H,H
+MCQ092,Ever receive blood transfusion,MCQ092,MCQ_H,H
+HUQ010,General health condition,HUQ010,HUQ_H,H
+KIQ480,How many times urinate in night?,KIQ480,KIQ_U_H,H
+LBXHA,Hepatitis A Antibody (Anti-HAV),LBXHA,HEPA_H,H
+MCQ160A,Doctor ever said you had arthritis,MCQ160A,MCQ_H,H
+SMQ020,Smoked at least 100 cigarettes in life,SMQ020,SMQ_H,H
+MCQ010,Ever been told you have asthma,MCQ010,MCQ_H,H
+DIQ170,Ever told have health risk for diabetes,DIQ170,DIQ_H,H
+DMDHRMAR,HH Ref Person Marital Status,DMDHRMAR,DEMO_H,H
+HOQ065,"Home owned, bought, rented, other",HOQ065,HOQ_H,H
+BPXPTY,Pulse type:,BPXPTY,BPX_H,H
+KIQ042,Leak urine during physical activities,KIQ042,KIQ_U_H,H
+RIDAGEYR,Age at Screening Adjudicated - Recode,RIDAGEYR,DEMO_H,H
+LBXHGB,Hemoglobin (g/dL),LBXHGB,CBC_H,H
+LBXTC,Total cholesterol (mg/dL),LBXTC,TCHOL_H,H
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPXDI3,BPX_H,H
+IMQ011,Received hepatitis A vaccine,IMQ011,IMQ_H,H
+HSAQUEX,Source of Health Status Data,HSAQUEX,HSQ_H,H
+KIQ046,Leak urine during nonphysical activities,KIQ046,KIQ_U_H,H
+DIQ010,Doctor told you have diabetes,DIQ010,DIQ_H,H
+HIQ210,Time when no insurance in past year?,HIQ210,HIQ_H,H
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPXDI2,BPX_H,H
+DBQ700,How healthy is the diet,DBQ700,DBQ_H,H
+BPXML1,MIL: maximum inflation levels (mm Hg),BPXML1,BPX_H,H
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPXSY2,BPX_H,H
+WHD050,Self-reported weight-1 yr ago (pounds),WHD050,WHQ_H,H
+DBQ229,Regular milk drinker,DBQ229,DBQ_H,H
+OCD390G,Kind of work you have done the longest,OCD390G,OCQ_H,H
+LBXLYPCT,Lymphocyte percent (%),LBXLYPCT,CBC_H,H
+URXUMS,"Albumin, urine (mg/L)",URXUMS,ALB_CR_H,H
+HUQ071,Overnight hospital patient in last year,HUQ071,HUQ_H,H
+LBXMCVSI,Mean cell volume (fL),LBXMCVSI,CBC_H,H
+WHD120,Self-reported weight - age 25 (pounds),WHD120,WHQ_H,H
+LBXPLTSI,Platelet count (%) SI,LBXPLTSI,CBC_H,H
+MCQ160B,Ever told had congestive heart failure,MCQ160B,MCQ_H,H
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPXSY1,BPX_H,H
+HUQ020,Health now compared with 1 year ago,HUQ020,HUQ_H,H
+WHQ070,Tried to lose weight in past year,WHQ070,WHQ_H,H
+WHQ030,How do you consider your weight,WHQ030,WHQ_H,H
+PEASCST1,Blood Pressure Status,PEASCST1,BPX_H,H
+FSD032B,HH Food didn't last,FSD032B,FSQ_H,H
+DMDCITZN,Citizenship Status,DMDCITZN,DEMO_H,H
+MCQ220,Ever told you had cancer or malignancy,MCQ220,MCQ_H,H
+LBXRBCSI,Red cell count SI,LBXRBCSI,CBC_H,H
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ120Q,ALQ_H,H
+HUQ030,Routine place to go for healthcare,HUQ030,HUQ_H,H
+LBDBANO,Basophils number,LBDBANO,CBC_H,H
+MCQ160G,Ever told you had emphysema,MCQ160G,MCQ_H,H
+PEASCTM1,Blood Pressure Time in Seconds,PEASCTM1,BPX_H,H
+MIALANG,Language of MEC Interview,MIALANG,DEMO_H,H
+FSD032A,HH Worried run out of food,FSD032A,FSQ_H,H
+PFQ049,Limitations keeping you from working,PFQ049,PFQ_H,H
+FIALANG,Language of Family Interview,FIALANG,DEMO_H,H
+WHQ040,"Like to weigh more, less or same",WHQ040,WHQ_H,H
+BMXARML,Upper Arm Length (cm),BMXARML,BMX_H,H
+MCQ160C,Ever told you had coronary heart disease,MCQ160C,MCQ_H,H
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPXDI1,BPX_H,H
+MCQ160E,Ever told you had heart attack,MCQ160E,MCQ_H,H
+MCQ300B,Close relative had asthma?,MCQ300B,MCQ_H,H
+BMXWT,Weight (kg),BMXWT,BMX_H,H
+LBXBPB,Lead (ug/dL),LBXBPB,PBCD_H,H
+DMDMARTL,Marital Status,DMDMARTL,DEMO_H,H
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ101,ALQ_H,H
+LBXEOPCT,Eosinophils percent (%),LBXEOPCT,CBC_H,H
+OCD150,Type of work done last week,OCD150,OCQ_H,H
+LBXMOPCT,Monocyte percent (%),LBXMOPCT,CBC_H,H
+MCQ160K,Ever told you had chronic bronchitis,MCQ160K,MCQ_H,H
+LBDLYMNO,Lymphocyte number,LBDLYMNO,CBC_H,H
+LBXNEPCT,Segmented neutrophils percent (%),LBXNEPCT,CBC_H,H
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ053,MCQ_H,H
+MCQ160M,Ever told you had a thyroid problem,MCQ160M,MCQ_H,H
+PAAQUEX,Questionnaire source flag for weighting,PAAQUEX,PAQ_H,H
+BMDSTATS,Body Measures Component Status Code,BMDSTATS,BMX_H,H
+DIQ160,Ever told you have prediabetes,DIQ160,DIQ_H,H
+LBXTHG,"Mercury, total (ug/L)",LBXTHG,PBCD_H,H
+LBXHCT,Hematocrit (%),LBXHCT,CBC_H,H
+BPQ060,Ever had blood cholesterol checked,BPQ060,BPQ_H,H
+BPQ020,Ever told you had high blood pressure,BPQ020,BPQ_H,H
+DBQ197,Past 30 day milk product consumption,DBQ197,DBQ_H,H
+RIAGENDR,Gender,RIAGENDR,DEMO_H,H
+DMDHRGND,HH Ref Person Gender,DMDHRGND,DEMO_H,H
+HSQ510,SP have stomach or intestinal illness?,HSQ510,HSQ_H,H
+KIQ005,How often have urinary leakage,KIQ005,KIQ_U_H,H
+LBXHBS,Hepatitis B Surface Antibody,LBXHBS,HEPB_S_H,H
+BPXPLS,60 sec. pulse (30 sec. pulse * 2):,BPXPLS,BPX_H,H
+FSD032C,HH Couldn't afford balanced meals,FSD032C,FSQ_H,H
+BMXARMC,Arm Circumference (cm),BMXARMC,BMX_H,H
+HSQ500,SP recent health - over past 4 weeks,HSQ500,HSQ_H,H
+BMXBMI,Body Mass Index (kg/m**2),BMXBMI,BMX_H,H
+WHD020,Current Self-reported weight (pounds),WHD020,WHQ_H,H
+PFQ051,Limited in amount of work you can do,PFQ051,PFQ_H,H
+MCQ160D,Ever told you had angina/angina pectoris,MCQ160D,MCQ_H,H
+MCQ160F,Ever told you had a stroke,MCQ160F,MCQ_H,H
+BPXPULS,Pulse regular or irregular?,BPXPULS,BPX_H,H
+HIQ011,Covered by health insurance,HIQ011,HIQ_H,H
+DMDEDUC2,Education Level - Adults 20+,DMDEDUC2,DEMO_H,H
+LBDHDD,Direct HDL-Cholesterol (mg/dL),LBDHDD,HDL_H,H
+DMDHRAGE,HH Ref Person Age,DMDHRAGE,DEMO_H,H
+DIQ180,Had blood tested past three years,DIQ180,DIQ_H,H
+BMXWAIST,Waist Circumference (cm),BMXWAIST,BMX_H,H
+RIDRETH1,Race/Ethnicity - Recode,RIDRETH1,DEMO_H,H
+SIALANG,Language of SP Interview,SIALANG,DEMO_H,H
+HUQ090,Seen mental health professional /past yr,HUQ090,HUQ_H,H
+BMXLEG,Upper Leg Length (cm),BMXLEG,BMX_H,H

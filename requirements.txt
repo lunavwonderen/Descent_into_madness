@@ -1,2 +1,5 @@
 numpy
 pandas
+lxml # to read tables from a web page
+ipykernel  # to run Jupyter notebooks on .venv
+scikit-learn  # splitting, imputation, scaling, logistic regression
