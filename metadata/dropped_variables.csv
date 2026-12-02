@@ -1,0 +1,13 @@
+code,reason
+HSQ470,Healthy Days (physical health): not publicly released for 2013-2014
+HSQ480,Healthy Days (mental health): not publicly released for 2013-2014
+HSQ490,Healthy Days (activity limitation): not publicly released for 2013-2014
+BPQ150A,Food in past 30 min before BP measurement: dropped in 2013-2014
+BPQ150B,Alcohol in past 30 min before BP measurement: dropped in 2013-2014
+BPQ150C,Coffee in past 30 min before BP measurement: dropped in 2013-2014
+BPQ150D,Cigarettes in past 30 min before BP measurement: dropped in 2013-2014
+RDQ070,Wheezing in past year: not found in 2013-2014
+RDQ140,Dry night cough in past year: not found in 2013-2014
+MCQ140,Trouble seeing even with glasses: not found in 2013-2014
+HUQ050,"Healthcare visits: replaced by HUQ051, which counts fewer kinds of visits"
+SMD410,Smoking inside home: questions revised in 2013-2014
