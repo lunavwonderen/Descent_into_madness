@@ -1,5 +1,17 @@
+# Data Processing
 numpy
 pandas
 lxml # to read tables from a web page
 ipykernel  # to run Jupyter notebooks on .venv
 scikit-learn  # splitting, imputation, scaling, logistic regression
+
+# For FT-Transformer code
+rtdl_revisiting_models # package for FT Model
+torch # PyTorch: building networks
+scipy
+tqdm
+
+# For Feed Forward Replication Network
+
+
+
