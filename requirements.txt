@@ -14,4 +14,6 @@ tqdm
 # For Feed Forward Replication Network
 
 
-
+# For LLM comparison
+anthropic  # Claude API
+python-dotenv  # reads the API key from the .env file
