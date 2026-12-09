@@ -28,8 +28,11 @@ y_train = train["depressed"]
 - Training part: 16,548 participants (cycles D–G, 2005–2012), 8.6% depressed
 - Validation: 4,137 participants (D–G), 8.6% depressed; stratified split, `random_state=42`
 - Test: 5,372 participants (cycle H, 2013–2014), 9.5% depressed; use **only once**, for the final evaluation
-- **No 10-fold CV:** we adopt the paper's architecture (5 × 500) and compare with its **cross-temporal AUC of 0.92**. The proposal still mentions 10-fold CV and needs updating.
-- Tuning choices (early stopping, **decision threshold** for sensitivity/F1) are made on the **validation set**, never on the test set.
+- **10-fold cross-validation (2005–2012):** like the paper, the models use 10-fold CV. The training part and the validation set are put back together (all 20,685 people) and split into 10 chunks (`StratifiedKFold(n_splits=10, shuffle=True, random_state=42)`). Each chunk is left out once: the model is trained on the other 9 chunks (with a new 20% slice of them used for early stopping and the threshold, and preprocessing fitted on the rest), and then tested on the left-out chunk. The 10 results are averaged. Same folds for all models.
+- **Final test (2013–2014): still to decide.** Either the model is trained on the training part, with the epoch and threshold chosen on the validation set (option A), or it is trained on 100% of 2005–2012 and stopped at a fixed epoch (option B). Either way, the final model is tested only once on 2013–2014 and compared with the paper's cross-temporal AUC of 0.92.
+- **LLM comparison:** the LLM is not trained, so it does not use the training part. A small part of the validation set is used to try out the prompt and choose the threshold; the comparison itself is done on 1,000 test participants.
+- **No architecture search:** we take the paper's chosen architecture (5 layers × 500 nodes).
+- Choices like early stopping and the decision threshold are never made on the test set.
 
 ## Label and sample
 
@@ -56,6 +59,7 @@ y_train = train["depressed"]
 - `BPQ060` was **filled in logically** in cycles G and H (skip pattern via `BPQ080`).
 - Several variables are missing because of **skip patterns** (e.g. `ALQ120Q`), so missingness carries information that imputation partly loses; a possible angle for the twist.
 - **Survey weights are ignored**, as in the paper.
+- The **preprocessed files** follow the replication network's preprocessing (median/mode imputation + standardisation). The FT-Transformer uses its **own preprocessing** (with a "missing" category for categorical variables), fitted from the unimputed files; see the FT-Transformer notebook.
 
 ## Setup
 
