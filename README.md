@@ -4,7 +4,7 @@ A Python project repository for our deep learning project: replicating and exten
 
 ## Getting started
 
-✚ We use Python 3.9.6 (check with `python --version`), so everyone works with the same package versions.
+We use Python 3.9.6 (check with `python --version`), so everyone works with the same package versions.
 
 Create and activate a virtual environment from the repository root:
 
@@ -15,7 +15,7 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-✚ **macOS / Linux:**
+**macOS / Linux:**
 
 ```bash
 python3 -m venv .venv
@@ -28,36 +28,25 @@ Then install the project's dependencies:
 pip install -r requirements.txt
 ```
 
-✚ To run Jupyter notebooks in VS Code, select `.venv` as the kernel (Select Kernel → Python Environments → `.venv`).
+To run Jupyter notebooks in VS Code, select `.venv` as the kernel (Select Kernel → Python Environments → `.venv`).
 
 ## Repository contents
 
 - `requirements.txt` lists the Python libraries the project needs, so everyone can install them with one command. When you start using a new library, add it to this file.
-- `python_scripts/` holds the project's Python scripts and notebooks:
-  - `make_rough_dataset.py` downloads NHANES 2005–2006 data and builds a rough dataset for prototyping the models.
-  - ✚ `01_download_nhanes.ipynb` is the full data cleaning pipeline: it downloads NHANES 2005–2014, merges all cycles, builds the depression label, and creates the final train/validation/test datasets.
-- ✚ `metadata/` holds small reference files used by the data cleaning: the paper's variable list, the lookup of which NHANES file contains each variable per cycle, the dropped variables with reasons, and the lists of continuous/categorical variables.
-- ✚ `DATA_CLEANING.md` documents all data cleaning decisions and how to use the final datasets. **Read this before building the models.**
-- `.gitignore` excludes Python cache files, virtual environments, and the `data/` directory.
+- `python_scripts/` holds the data cleaning notebook:
+  - `01_download_nhanes.ipynb` is the full data cleaning pipeline: it downloads NHANES 2005–2014, merges all cycles, builds the depression label, and creates the final train/validation/test datasets.
+- `metadata/` holds small reference files used by the data cleaning: the paper's variable list, the lookup of which NHANES file contains each variable per cycle, the dropped variables with reasons, and the lists of continuous/categorical variables.
+- `DATA_CLEANING.md` documents all data cleaning decisions and how to use the final datasets. **Read this before building the models.**
+- `.gitignore` excludes Python cache files, virtual environments, the `data/` directory, the `.env` file with the API key, model outputs (except the small results files), and system files.
 - `data/` is intended for local project data. Its contents are ignored by Git and will not be included in commits.
 
 ## Running the project
 
-Run scripts from the repository root, so the `data/` folder is created in the right place. For example, to build the rough dataset:
-
-```powershell
-python python_scripts\make_rough_dataset.py
-```
-
-This saves the dataset to `data/processed/nhanes_2005_2006_rough.csv`.
-
-✚ ### Full dataset (data cleaning notebook)
-
-Open `python_scripts/01_download_nhanes.ipynb` in VS Code and run **Restart → Run All**. The notebook uses paths relative to its own folder, so it also writes to the `data/` folder in the repository root. It needs an internet connection (it downloads the NHANES files from the CDC website) and takes several minutes.
+Open `python_scripts/01_download_nhanes.ipynb` in VS Code and run **Restart → Run All**. The notebook uses paths relative to its own folder, so it writes to the `data/` folder in the repository root. It needs an internet connection (it downloads the NHANES files from the CDC website) and takes several minutes.
 
 It saves the final datasets to `data/processed/`:
-- `train_preprocessed.pkl`, `val_preprocessed.pkl`, `test_preprocessed.pkl`: imputed + standardised, ready for modelling
-- `train_unimputed.pkl`, `val_unimputed.pkl`, `test_unimputed.pkl`: before imputation and standardisation
-- `preprocessor.joblib`: the fitted preprocessing
+- `train_unimputed.pkl`, `val_unimputed.pkl`, `test_unimputed.pkl`: the cleaned data, with missing values still as NaN. Each model does its own imputation and standardisation.
+
+It also saves `metadata/variable_types.json`, the lists of continuous and categorical variables.
 
 See `DATA_CLEANING.md` for what each file contains and how to load it.
