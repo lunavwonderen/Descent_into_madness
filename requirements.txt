@@ -14,4 +14,7 @@ tqdm
 # For Feed Forward Replication Network
 
 
+# For SHAP analysis
+shap        # permutation SHAP explainer and plots
+matplotlib  # figures (beeswarm and dependence plots)
 
