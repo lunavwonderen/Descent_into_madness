@@ -1,15 +1,26 @@
 {
   "model": "Feedforward network (5 x 500, sigmoid), with missing indicators (V2)",
+  "data": {
+    "n_train": 16548,
+    "n_val": 4137,
+    "test_evaluated": false
+  },
   "training": {
-    "init": "xavier_normal",
+    "seed": 0,
+    "batch_size": 256,
+    "patience": 16,
     "optimizer": "AdamW",
     "lr": 0.0001,
     "weight_decay": 1e-05,
-    "batch_size": 256,
-    "patience": 16,
-    "seed": 0,
     "best_epoch": 16,
-    "best_val_auc": 0.8680279519215094
+    "best_val_auc": 0.8680279519215094,
+    "stopped_after_epoch": 32
+  },
+  "environment": {
+    "device": "cpu",
+    "torch": "2.2.2",
+    "numpy": "1.26.4",
+    "pandas": "3.0.6"
   },
   "threshold": 0.3708797097206116,
   "validation_metrics": {
@@ -18,7 +29,6 @@
     "precision": 0.49577464788732395,
     "F1": 0.4943820224719101
   },
-  "test_evaluated": false,
   "columns": [
     "LBXGH",
     "BPXSY3",
@@ -293,5 +303,17 @@
     "DIQ180_missing",
     "SIALANG_missing",
     "HUQ090_missing"
-  ]
+  ],
+  "initialisation": "xavier_normal",
+  "preprocessing": {
+    "continuous": "median imputation + standardisation, fitted on the training part",
+    "categorical": "mode imputation + standardisation; codes unseen in training = missing",
+    "missing_indicators": "0/1 per variable with any missing value in training",
+    "indicator_exclude": [
+      "LBXBCD",
+      "LBXBPB",
+      "LBXTHG"
+    ],
+    "n_indicators": 128
+  }
 }
