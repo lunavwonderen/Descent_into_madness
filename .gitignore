@@ -1,13 +1,35 @@
 # Python
+## Cache files Python creates automatically when running code.
+## They are rebuilt on every computer, so there is no need to share them.
 __pycache__/
 *.py[cod]
 
 # Virtual environments
+## Each person creates their own environment from requirements.txt.
+## Environments are large and specific to one computer, so they are not shared.
 venv/
 .venv/
 
 # Project data
+## NHANES data and the cleaned .pkl datasets. They are large and can be
+## regenerated with python_scripts/01_download_nhanes.ipynb (or taken from the shared drive).
 data/
 
-# For API
+# For API:  Contains the Anthropic API key. Secret: never share or commit it.
 .env
+
+# Model outputs: ignored, except the small results files with the model scores
+**/outputs/*
+!**/outputs/*_results.json
+
+# Jupyter
+## Automatic backup copies of notebooks, created when a notebook is opened
+## in Jupyter Notebook or Jupyter Lab (not in VS Code).
+.ipynb_checkpoints/
+
+# Operating system files
+## Hidden files macOS (.DS_Store) and Windows (Thumbs.db, desktop.ini) create
+## to store folder display settings. They are not part of the project.
+.DS_Store
+Thumbs.db
+desktop.ini
