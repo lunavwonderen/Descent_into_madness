@@ -17,6 +17,7 @@ handles both, so all other functions work for either model.
 
     save_model(model, path, model_args, info)   weights + rebuild settings (.pt), results (.json)
     make_run_info(model_description, data, ...)  the results and settings to save, same layout per model
+    save_predictions(model, data, raw, path, ...) each participant's probability (SEQN), val (+ test)
     load_model(path, model_class, device)        rebuild the model and load its weights
     make_cv_splits(train_df, val_df, ...)        create the CV folds once, for all models
     get_fold(df, splits, fold)                   the training, validation and test part of one fold
@@ -179,6 +180,46 @@ def make_run_info(
         run_info.update(extra)
 
     return run_info
+
+
+def save_predictions(
+    model: torch.nn.Module,
+    data: dict,
+    raw: Dict[str, pd.DataFrame],
+    model_path: Union[str, Path],
+    evaluate_test: bool = False,
+) -> None:
+    """Save each participant's predicted probability of depression, next to the saved model.
+
+    Writes <name>_val_predictions.csv, and <name>_test_predictions.csv only when
+    evaluate_test=True (the single final run). Columns: SEQN, depressed, probability.
+    These files are used to compare the models on exactly the same participants (by SEQN).
+
+    Args:
+        model:          the trained network (feedforward or FT-Transformer).
+        data:           the data dictionary the model was evaluated on (same row order as raw).
+        raw:            the unimputed tables {"val": ..., "test": ...}, with SEQN and depressed.
+        model_path:     where the model was saved, e.g. "outputs/ft_transformer_8020.pt";
+                        the prediction files get the same name and folder.
+        evaluate_test:  RUN_TEST. False -> validation only, so the test set stays unseen.
+    """
+    model_path = Path(model_path)
+    parts = ["val", "test"] if evaluate_test else ["val"]
+
+    for part in parts:
+        seqn = raw[part]["SEQN"].to_numpy().astype(np.int64)        # e.g. 69566.0 -> 69566
+        labels = raw[part]["depressed"].to_numpy().astype(np.int64)
+        probability = predict_proba(model, data, part)
+
+        # Checks: one prediction per participant, in the same row order as raw
+        assert len(seqn) == len(probability), f"{part}: {len(seqn)} SEQNs but {len(probability)} predictions"
+        assert len(np.unique(seqn)) == len(seqn), f"{part}: duplicate SEQNs"
+        assert np.array_equal(labels, data[part]["y"].cpu().numpy().astype(np.int64)), \
+            f"{part}: labels in data and raw differ (rows not in the same order?)"
+
+        path = model_path.with_name(f"{model_path.stem}_{part}_predictions.csv")
+        pd.DataFrame({"SEQN": seqn, "depressed": labels, "probability": probability}).to_csv(path, index=False)
+        print(f"Saved {path.name} ({len(seqn):,} participants)")
 
 
 def load_model(

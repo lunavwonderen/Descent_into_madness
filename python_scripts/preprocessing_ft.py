@@ -7,14 +7,13 @@ Starts from the unimputed files written by the data cleaning notebook
 then applied unchanged to the validation and test data, so no information from those people leaks
 into the model. In the cross-validation it is fitted again on every fold's training part.
 It involves no randomness: fitting it on the same training data always gives the same inputs.
+The variable lists (continuous, categorical, indicator exclusions) come from the shared
+python_scripts/variable_definitions.py, the same definitions as for the other models.
 
     prepare_data(train_df, val_df, test_df)   fit on train_df, return the inputs of all three parts
     column_names(train_df)                    the name of every input column, in the model's order
     indicator_columns(train_df)               the continuous variables that get a missing indicator
 """
-
-import json
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -22,20 +21,12 @@ from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-# --- Variable lists, written by the data cleaning notebook --------------------------------------
-# The path is relative to this file (python_scripts/ -> repository root -> metadata/), so it
-# works from any notebook folder.
-_META_DIR = Path(__file__).resolve().parent.parent / "metadata"
-with open(_META_DIR / "variable_types.json") as f:
-    _var_types = json.load(f)
-
-cont_cols = _var_types["numeric_vars"]       # 55 continuous variables
-cat_cols = _var_types["categorical_vars"]    # 90 categorical variables
-
-# Continuous variables that never get a missing indicator, whatever their missingness.
-# Blood metals: measured in a random half-sample in 2013–2014, so their missingness
-# says nothing about depression and is far more common in the test set than in training.
-INDICATOR_EXCLUDE = ["LBXBCD", "LBXBPB", "LBXTHG"]
+# Continuous/categorical variables and the indicator exclusions, shared by all models
+# (python_scripts/variable_definitions.py):
+#   cont_cols           the 55 continuous variables
+#   cat_cols            the 90 categorical variables
+#   INDICATOR_EXCLUDE   continuous variables that never get a missing indicator (the blood metals)
+from variable_definitions import INDICATOR_EXCLUDE, cat_cols, cont_cols
 
 
 def indicator_columns(train_df: pd.DataFrame) -> list:
