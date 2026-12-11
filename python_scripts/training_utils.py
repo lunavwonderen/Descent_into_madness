@@ -16,6 +16,7 @@ The models differ in how they are called: the feedforward network takes one inpu
 handles both, so all other functions work for either model.
 
     save_model(model, path, model_args, info)   weights + rebuild settings (.pt), results (.json)
+    make_run_info(model_description, data, ...)  the results and settings to save, same layout per model
     load_model(path, model_class, device)        rebuild the model and load its weights
     make_cv_splits(train_df, val_df, ...)        create the CV folds once, for all models
     get_fold(df, splits, fold)                   the training, validation and test part of one fold
@@ -98,6 +99,86 @@ def save_model(
             json.dump(info, f, indent=2)
 
     print(f"Saved {path}" + (f" and {_info_path(path).name}" if info is not None else ""))
+
+
+def make_run_info(
+    model_description: str,
+    data: dict,
+    best: dict,
+    history: list,
+    results: dict,
+    optimizer: torch.optim.Optimizer,
+    columns,
+    test_evaluated: bool,
+    seed: int = 0,
+    batch_size: int = 256,
+    patience: int = 16,
+    extra: Optional[dict] = None,
+) -> dict:
+    """The results and settings of one trained model, in the same layout for every model.
+
+    Pass the result to save_model(..., info=run_info); it is saved as <name>_results.json.
+    Most values are read from the training outputs themselves, so they cannot be mistyped.
+
+    Args:
+        model_description:  short text, e.g. "FT-Transformer (rtdl_revisiting_models), default settings".
+        data:               the data dictionary the model was trained on ({"train": {..., "y"}, "val": ...}).
+        best, history:      the outputs of train_model().
+        results:            the output of final_evaluation().
+        optimizer:          the optimizer used in training (name, lr and weight decay are read from it).
+        columns:            the name of every input column, in model order (needed for SHAP):
+                              Feedforward:    one list, e.g. list(X_train.columns)
+                              FT-Transformer: {"x_cont": [...], "x_cat": [...]}
+        test_evaluated:     True if the test set was evaluated (RUN_TEST).
+        seed:               the torch.manual_seed() set right before building the model.
+        batch_size, patience: the values given to train_model() (its defaults: 256 and 16).
+        extra:              model-specific information, added as extra entries,
+                            e.g. {"preprocessing": {...}} for the FT-Transformer.
+
+    Returns:
+        run_info: {"model", "data", "training", "environment", "threshold",
+                   "validation_metrics", ("test_metrics",) "columns", + the entries of extra}
+    """
+    settings = optimizer.param_groups[0]          # lr and weight decay as actually used in training
+
+    run_info = {
+        "model": model_description,
+        "data": {
+            "n_train": len(data["train"]["y"]),
+            "n_val": len(data["val"]["y"]),
+            "test_evaluated": test_evaluated,
+        },
+        "training": {
+            "seed": seed,
+            "batch_size": batch_size,
+            "patience": patience,
+            "optimizer": type(optimizer).__name__,    # e.g. "AdamW"
+            "lr": settings["lr"],
+            "weight_decay": settings["weight_decay"],
+            "best_epoch": best["epoch"],
+            "best_val_auc": float(best["val"]),
+            "stopped_after_epoch": history[-1]["epoch"],   # the last epoch that actually ran
+        },
+        "environment": {                              # to check later that results came from the same setup
+            "device": data["train"]["y"].device.type, # "cuda" (GPU) or "cpu"
+            "torch": torch.__version__,
+            "numpy": np.__version__,
+            "pandas": pd.__version__,
+        },
+        "threshold": results["threshold"],            # max F1 on validation; reuse it for the test set
+        "validation_metrics": results["val"],         # AUC, sensitivity, precision, F1
+    }
+    if test_evaluated:
+        run_info["test_metrics"] = results["test"]
+    run_info["columns"] = columns
+
+    # Model-specific entries; they may not replace a shared entry
+    if extra:
+        overlap = set(extra) & set(run_info)
+        assert not overlap, f"extra would overwrite shared entries: {overlap}"
+        run_info.update(extra)
+
+    return run_info
 
 
 def load_model(
