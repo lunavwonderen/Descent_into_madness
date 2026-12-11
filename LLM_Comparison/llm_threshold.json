@@ -1,0 +1,4 @@
+{
+  "threshold": 0.25,
+  "chosen_on": "val_threshold (1,000 participants), max F1"
+}
