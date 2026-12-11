@@ -33,8 +33,12 @@ To run Jupyter notebooks in VS Code, select `.venv` as the kernel (Select Kernel
 ## Repository contents
 
 - `requirements.txt` lists the Python libraries the project needs, so everyone can install them with one command. When you start using a new library, add it to this file.
-- `python_scripts/` holds the data cleaning notebook:
+- `python_scripts/` holds the shared notebooks and code:
   - `01_download_nhanes.ipynb` is the full data cleaning pipeline: it downloads NHANES 2005–2014, merges all cycles, builds the depression label, and creates the final train/validation/test datasets.
+  - `02_make_cv_splits.ipynb` creates the 10 cross-validation folds once and saves them in `metadata/cv_splits.csv`, so all models use the same folds.
+  - `preprocessing_flat.py` is the preprocessing for the models that take one flat table (logistic regression and feedforward network): filling in missing values and standardisation, optionally with 0/1 missing-indicator columns. It is fitted on the training part only (again in every CV fold) and applied unchanged to validation and test.
+  - `models.py` defines the network architectures once (currently the feedforward network of Oh et al., 2019), so all notebooks use exactly the same design. It is also used to rebuild a saved model, e.g. for SHAP.
+  - `training_utils.py` holds the helper functions shared by the feedforward network and the FT-Transformer: saving and loading models, the CV folds, training, the evaluation (decision threshold and metrics) and the CV summary.
 - `metadata/` holds small reference files used by the data cleaning: the paper's variable list, the lookup of which NHANES file contains each variable per cycle, the dropped variables with reasons, and the lists of continuous/categorical variables.
 - `DATA_CLEANING.md` documents all data cleaning decisions and how to use the final datasets. **Read this before building the models.**
 - `.gitignore` excludes Python cache files, virtual environments, the `data/` directory, the `.env` file with the API key, model outputs (except the small results files), and system files.
