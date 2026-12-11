@@ -15,6 +15,9 @@ venv/
 ## regenerated with python_scripts/01_download_nhanes.ipynb (or taken from the shared drive).
 data/
 
+# For API:  Contains the Anthropic API key. Secret: never share or commit it.
+.env
+
 # Model outputs: ignored, except the small results files with the model scores
 **/outputs/*
 !**/outputs/*_results.json
