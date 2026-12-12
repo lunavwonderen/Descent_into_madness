@@ -16,6 +16,8 @@ The models differ in how they are called: the feedforward network takes one inpu
 handles both, so all other functions work for either model.
 
     save_model(model, path, model_args, info)   weights + rebuild settings (.pt), results (.json)
+    make_run_info(model_description, data, ...)  the results and settings to save, same layout per model
+    save_predictions(model, data, raw, path, ...) each participant's probability (SEQN), val (+ test)
     load_model(path, model_class, device)        rebuild the model and load its weights
     make_cv_splits(train_df, val_df, ...)        create the CV folds once, for all models
     get_fold(df, splits, fold)                   the training, validation and test part of one fold
@@ -98,6 +100,126 @@ def save_model(
             json.dump(info, f, indent=2)
 
     print(f"Saved {path}" + (f" and {_info_path(path).name}" if info is not None else ""))
+
+
+def make_run_info(
+    model_description: str,
+    data: dict,
+    best: dict,
+    history: list,
+    results: dict,
+    optimizer: torch.optim.Optimizer,
+    columns,
+    test_evaluated: bool,
+    seed: int = 0,
+    batch_size: int = 256,
+    patience: int = 16,
+    extra: Optional[dict] = None,
+) -> dict:
+    """The results and settings of one trained model, in the same layout for every model.
+
+    Pass the result to save_model(..., info=run_info); it is saved as <name>_results.json.
+    Most values are read from the training outputs themselves, so they cannot be mistyped.
+
+    Args:
+        model_description:  short text, e.g. "FT-Transformer (rtdl_revisiting_models), default settings".
+        data:               the data dictionary the model was trained on ({"train": {..., "y"}, "val": ...}).
+        best, history:      the outputs of train_model().
+        results:            the output of final_evaluation().
+        optimizer:          the optimizer used in training (name, lr and weight decay are read from it).
+        columns:            the name of every input column, in model order (needed for SHAP):
+                              Feedforward:    one list, e.g. list(X_train.columns)
+                              FT-Transformer: {"x_cont": [...], "x_cat": [...]}
+        test_evaluated:     True if the test set was evaluated (RUN_TEST).
+        seed:               the torch.manual_seed() set right before building the model.
+        batch_size, patience: the values given to train_model() (its defaults: 256 and 16).
+        extra:              model-specific information, added as extra entries,
+                            e.g. {"preprocessing": {...}} for the FT-Transformer.
+
+    Returns:
+        run_info: {"model", "data", "training", "environment", "threshold",
+                   "validation_metrics", ("test_metrics",) "columns", + the entries of extra}
+    """
+    settings = optimizer.param_groups[0]          # lr and weight decay as actually used in training
+
+    run_info = {
+        "model": model_description,
+        "data": {
+            "n_train": len(data["train"]["y"]),
+            "n_val": len(data["val"]["y"]),
+            "test_evaluated": test_evaluated,
+        },
+        "training": {
+            "seed": seed,
+            "batch_size": batch_size,
+            "patience": patience,
+            "optimizer": type(optimizer).__name__,    # e.g. "AdamW"
+            "lr": settings["lr"],
+            "weight_decay": settings["weight_decay"],
+            "best_epoch": best["epoch"],
+            "best_val_auc": float(best["val"]),
+            "stopped_after_epoch": history[-1]["epoch"],   # the last epoch that actually ran
+        },
+        "environment": {                              # to check later that results came from the same setup
+            "device": data["train"]["y"].device.type, # "cuda" (GPU) or "cpu"
+            "torch": torch.__version__,
+            "numpy": np.__version__,
+            "pandas": pd.__version__,
+        },
+        "threshold": results["threshold"],            # max F1 on validation; reuse it for the test set
+        "validation_metrics": results["val"],         # AUC, sensitivity, precision, F1
+    }
+    if test_evaluated:
+        run_info["test_metrics"] = results["test"]
+    run_info["columns"] = columns
+
+    # Model-specific entries; they may not replace a shared entry
+    if extra:
+        overlap = set(extra) & set(run_info)
+        assert not overlap, f"extra would overwrite shared entries: {overlap}"
+        run_info.update(extra)
+
+    return run_info
+
+
+def save_predictions(
+    model: torch.nn.Module,
+    data: dict,
+    raw: Dict[str, pd.DataFrame],
+    model_path: Union[str, Path],
+    evaluate_test: bool = False,
+) -> None:
+    """Save each participant's predicted probability of depression, next to the saved model.
+
+    Writes <name>_val_predictions.csv, and <name>_test_predictions.csv only when
+    evaluate_test=True (the single final run). Columns: SEQN, depressed, probability.
+    These files are used to compare the models on exactly the same participants (by SEQN).
+
+    Args:
+        model:          the trained network (feedforward or FT-Transformer).
+        data:           the data dictionary the model was evaluated on (same row order as raw).
+        raw:            the unimputed tables {"val": ..., "test": ...}, with SEQN and depressed.
+        model_path:     where the model was saved, e.g. "outputs/ft_transformer_8020.pt";
+                        the prediction files get the same name and folder.
+        evaluate_test:  RUN_TEST. False -> validation only, so the test set stays unseen.
+    """
+    model_path = Path(model_path)
+    parts = ["val", "test"] if evaluate_test else ["val"]
+
+    for part in parts:
+        seqn = raw[part]["SEQN"].to_numpy().astype(np.int64)        # e.g. 69566.0 -> 69566
+        labels = raw[part]["depressed"].to_numpy().astype(np.int64)
+        probability = predict_proba(model, data, part)
+
+        # Checks: one prediction per participant, in the same row order as raw
+        assert len(seqn) == len(probability), f"{part}: {len(seqn)} SEQNs but {len(probability)} predictions"
+        assert len(np.unique(seqn)) == len(seqn), f"{part}: duplicate SEQNs"
+        assert np.array_equal(labels, data[part]["y"].cpu().numpy().astype(np.int64)), \
+            f"{part}: labels in data and raw differ (rows not in the same order?)"
+
+        path = model_path.with_name(f"{model_path.stem}_{part}_predictions.csv")
+        pd.DataFrame({"SEQN": seqn, "depressed": labels, "probability": probability}).to_csv(path, index=False)
+        print(f"Saved {path.name} ({len(seqn):,} participants)")
 
 
 def load_model(
