@@ -18,10 +18,6 @@ data/
 # For API:  Contains the Anthropic API key. Secret: never share or commit it.
 .env
 
-# Model outputs: ignored, except the small results files with the model scores
-**/outputs/*
-!**/outputs/*_results.json
-
 # Jupyter
 ## Automatic backup copies of notebooks, created when a notebook is opened
 ## in Jupyter Notebook or Jupyter Lab (not in VS Code).
