@@ -85,7 +85,7 @@ def main():
     # --- 2. Feature tokenizer -----------------------------------------------------
     tk_x, tk_w = 0.175, 0.14
     tokenizer = [
-        (0.65, C_CONT, "Linear embedding\none vector w, b per variable\ntoken = value × w + b"),
+        (0.65, C_CONT, "Linear embedding\nown w, b per variable\ntoken = value × w + b"),
         (0.41, C_CAT, "Embedding lookup\none learned vector\nper answer option"),
         (0.17, C_IND, "Embedding lookup\n2 learned vectors\n(observed / missing)"),
     ]
@@ -151,7 +151,7 @@ def main():
         "ln2": blk_y + 0.36,
         "ffn": blk_y + 0.47,
     }
-    box(ax, lx, layer_ys["ln1"], lw_, lh, "LayerNorm", C_LAYER, fontsize=8.5)
+    box(ax, lx, layer_ys["ln1"], lw_, lh, "LayerNorm\n(skipped in block 1)", C_LAYER, fontsize=8.5)
     box(ax, lx, layer_ys["att"], lw_, lh + 0.02,
         f"Multi-head self-attention\n({N_HEADS} heads: every token\nlooks at every other token)",
         C_LAYER, fontsize=8.2)
@@ -210,14 +210,6 @@ def main():
     ax.text(hx + hw / 2, out_y - 0.03,
             "threshold chosen on validation\n(max F1) → yes / no",
             ha="center", va="top", fontsize=7.8, color=MUTED, linespacing=1.3)
-
-    # --- Footer -------------------------------------------------------------------------
-    ax.text(0.01, 0.03,
-            f"FT-Transformer (Gorishniy et al., 2021), default settings: {N_BLOCKS} blocks, "
-            f"token size {D_TOKEN}, {N_HEADS} attention heads, attention dropout 0.2, "
-            f"FFN dropout 0.1. Trained with AdamW (lr 1e-4, weight decay 1e-5), "
-            f"binary cross-entropy, early stopping on validation AUC.",
-            ha="left", va="center", fontsize=7.8, color=MUTED)
 
     out_dir = Path(__file__).resolve().parent
     fig.savefig(out_dir / "ft_transformer_architecture.png", dpi=300, bbox_inches="tight")
