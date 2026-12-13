@@ -209,7 +209,9 @@ def save_predictions(
     for part in parts:
         seqn = raw[part]["SEQN"].to_numpy().astype(np.int64)        # e.g. 69566.0 -> 69566
         labels = raw[part]["depressed"].to_numpy().astype(np.int64)
-        probability = predict_proba(model, data, part)
+        # As 64-bit numbers, so the CSV keeps the exact value (the threshold is saved with full precision too):
+        # a participant exactly at the threshold then stays on the same side of it when the file is read back
+        probability = predict_proba(model, data, part).astype(np.float64)
 
         # Checks: one prediction per participant, in the same row order as raw
         assert len(seqn) == len(probability), f"{part}: {len(seqn)} SEQNs but {len(probability)} predictions"
