@@ -3,7 +3,7 @@
   "data": {
     "n_train": 16548,
     "n_val": 4137,
-    "test_evaluated": false
+    "test_evaluated": true
   },
   "training": {
     "seed": 0,
@@ -17,17 +17,23 @@
     "stopped_after_epoch": 32
   },
   "environment": {
-    "device": "cpu",
-    "torch": "2.2.2",
-    "numpy": "1.26.4",
-    "pandas": "3.0.6"
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2"
   },
-  "threshold": 0.3708797097206116,
+  "threshold": 0.3708796799182892,
   "validation_metrics": {
     "AUC": 0.8680279519215094,
     "sensitivity": 0.49299719887955185,
     "precision": 0.49577464788732395,
     "F1": 0.4943820224719101
+  },
+  "test_metrics": {
+    "AUC": 0.8371224945862893,
+    "sensitivity": 0.4520547945205479,
+    "precision": 0.49464668094218417,
+    "F1": 0.4723926380368098
   },
   "columns": [
     "LBXGH",
