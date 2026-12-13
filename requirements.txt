@@ -12,6 +12,7 @@ scipy
 tqdm
 
 # For Feed Forward Replication Network
+# (no extra packages: uses numpy, pandas, torch, scikit-learn, scipy above)
 
 
 # For SHAP analysis

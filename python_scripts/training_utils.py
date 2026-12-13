@@ -15,22 +15,23 @@ The models differ in how they are called: the feedforward network takes one inpu
 (batch["x"]), the FT-Transformer takes two (batch["x_cont"], batch["x_cat"]). get_logits()
 handles both, so all other functions work for either model.
 
-    save_model(model, path, model_args, info)   weights + rebuild settings (.pt), results (.json)
-    make_run_info(model_description, data, ...)  the results and settings to save, same layout per model
-    save_predictions(model, data, raw, path, ...) each participant's probability (SEQN), val (+ test)
-    load_model(path, model_class, device)        rebuild the model and load its weights
-    make_cv_splits(train_df, val_df, ...)        create the CV folds once, for all models
-    get_fold(df, splits, fold)                   the training, validation and test part of one fold
-    choose_threshold(y_true, y_prob)             the decision threshold with the highest F1
-    compute_metrics(y_true, y_prob, threshold)   AUC, sensitivity, precision and F1
-    iter_batches(data, batch_size, shuffle)      cut a split into matching mini-batches
-    get_logits(model, batch)                     one logit per person, for either model
-    predict_proba(model, data, part)             predicted probability of depression per person
-    early_stopping_auc(model, data, part)        AUC on one split; every epoch, during training
-    final_evaluation(model, data, evaluate_test) threshold + all metrics; once, after training
-    train_model(model, optimizer, data, ...)     train with early stopping, return the best model
-    make_cv_row(fold, best, results)             the results of one fold as one table row
-    summarize_cv(cv_rows)                        per-fold table + mean ± SD over the folds
+    save_model(model, path, model_args, info)       weights + rebuild settings (.pt), results (.json)
+    make_run_info(model_description, data, ...)     the results and settings to save, same layout per model
+    save_predictions(model, data, raw, path, ...)   each participant's probability (SEQN), val (+ test)
+    load_model(path, model_class, device)           rebuild the model and load its weights
+    make_cv_splits(train_df, val_df, ...)           create the CV folds once, for all models
+    get_fold(df, splits, fold)                      the training, validation and test part of one fold
+    choose_threshold(y_true, y_prob)                he decision threshold with the highest F1
+    compute_metrics(y_true, y_prob, threshold)      AUC, sensitivity, precision and F1
+    train_val_auc(y_train, p_train, y_val, p_val)   over/underfitting check: training vs validation AUC
+    iter_batches(data, batch_size, shuffle)         cut a split into matching mini-batches
+    get_logits(model, batch)                        one logit per person, for either model
+    predict_proba(model, data, part)                predicted probability of depression per person
+    early_stopping_auc(model, data, part)           AUC on one split; every epoch, during training
+    final_evaluation(model, data, evaluate_test)    threshold + all metrics; once, after training
+    train_model(model, optimizer, data, ...)        train with early stopping, return the best model
+    make_cv_row(fold, best, results)                the results of one fold as one table row
+    summarize_cv(cv_rows)                           per-fold table + mean ± SD over the folds
 """
 
 import copy
@@ -365,6 +366,35 @@ def compute_metrics(y_true: np.ndarray, y_prob: np.ndarray, threshold: float) ->
         "precision": float(sklearn.metrics.precision_score(y_true, y_hat, zero_division=0)),   # flagged people depressed
         "F1": float(sklearn.metrics.f1_score(y_true, y_hat, zero_division=0)),                 # balance of the two
     }
+
+
+def train_val_auc(
+    y_train: np.ndarray,
+    p_train: np.ndarray,
+    y_val: np.ndarray,
+    p_val: np.ndarray,
+) -> dict:
+    """Over- and underfitting check: the AUC on the training part next to the AUC on the validation set.
+
+    Works for every model, because it only needs labels and predicted probabilities:
+        Networks:             p_train = predict_proba(model, data, "train"), p_val = predict_proba(model, data, "val")
+        Logistic regression:  p_train = log_reg.predict_proba(X_train)[:, 1], p_val = log_reg.predict_proba(X_val)[:, 1]
+
+    A training AUC far above the validation AUC (large gap) points to overfitting: patterns learned
+    that only hold for the training participants. Both AUCs similar but low points to underfitting.
+    Only train vs validation is used for this check; the test set is never used to make choices.
+
+    Args:
+        y_train, p_train:  true labels (0/1) and predicted probabilities on the training part.
+        y_val, p_val:      the same on the validation set.
+
+    Returns:
+        {"train_auc", "val_auc", "gap"} as plain floats (so they can be saved as JSON),
+        with gap = train_auc - val_auc.
+    """
+    train_auc = float(sklearn.metrics.roc_auc_score(y_train, p_train))
+    val_auc = float(sklearn.metrics.roc_auc_score(y_val, p_val))
+    return {"train_auc": train_auc, "val_auc": val_auc, "gap": train_auc - val_auc}
 
 
 def iter_batches(
