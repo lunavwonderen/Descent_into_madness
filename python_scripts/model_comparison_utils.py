@@ -1,5 +1,6 @@
 """
-Shared helper functions for comparing the models (feedforward network, FT-Transformer and LLM).
+Shared helper functions for comparing the models (feedforward network, FT-Transformer, LLM and
+logistic regression).
 
 Every model delivers the same two inputs: a predictions file (one row per participant: SEQN,
 depressed, probability) and a file with its threshold, chosen on that model's own validation data
@@ -15,14 +16,17 @@ networks use in their own notebooks, so the metrics are defined in exactly the s
     check_saved_metrics(predictions, thresholds, ...) recomputed metrics equal the saved validation metrics
     bootstrap(compared, thresholds, n_draws, seed)    the metrics on resampled participants (paired)
     confidence_intervals(boot, point, level)          95% intervals per model and per difference
+    plot_roc_pr(compared, thresholds, ...)            ROC and precision-recall curves, side by side
 """
 
 import json
 from itertools import combinations
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from sklearn.metrics import average_precision_score, precision_recall_curve, roc_auc_score, roc_curve
 
 from training_utils import compute_metrics   # the same metric function the networks use
 
@@ -193,3 +197,99 @@ def confidence_intervals(boot: pd.DataFrame, point: pd.DataFrame, level: float =
                                          + ("" if lower <= 0 <= upper else " *"))
 
     return pd.DataFrame(per_model).T, pd.DataFrame(per_pair).T
+
+
+# Fixed colour and line style per model, so a model looks the same in every figure (the colour follows the
+# model, not its position). Colours: the first four slots of a colour-blind-checked categorical palette.
+# Each model also has its own line style, so the curves can be told apart without colour (e.g. in print).
+MODEL_STYLES = {
+    "FF":  {"color": "#257de0", "linestyle": "-"},     # blue, solid
+    "FT":  {"color": "#f47230", "linestyle": "--"},    # orange, dashed
+    "LLM": {"color": "#00b894", "linestyle": "-."},    # aqua, dash-dot
+    "LR":  {"color": "#f2a600", "linestyle": ":"},     # yellow, dotted
+}
+_EXTRA_STYLES = [{"color": "#ee7fac", "linestyle": "-"}, {"color": "#008a17", "linestyle": "--"}]   # other models
+
+_INK, _INK_SECONDARY, _GRID, _AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
+
+
+def plot_roc_pr(compared: pd.DataFrame, thresholds: dict, title: str = None, save_path=None):
+    """ROC curve (left) and precision-recall curve (right) for every model, in one figure.
+
+    Both panels use the same participants (the compared participants from select_common()), so the curves
+    belong exactly to the metrics in metrics_table(). Each model's own threshold is marked as a dot on its
+    curves: the yes/no decision behind its sensitivity, precision and F1. A participant counts as flagged if
+    their probability is at least the threshold, as in compute_metrics().
+
+    Args:
+        compared:    one row per participant: depressed + one probability column per model (from select_common()).
+        thresholds:  {model name: threshold chosen on that model's validation data}.
+        title:       figure title; say which data it shows (e.g. validation or test set).
+        save_path:   if given, the figure is also saved there (e.g. as .png), for the report.
+
+    Returns:
+        The matplotlib figure.
+    """
+    y = compared["depressed"].to_numpy()
+    share_depressed = y.mean()
+
+    fig, (ax_roc, ax_pr) = plt.subplots(1, 2, figsize=(11, 4.6))
+
+    for i, name in enumerate(thresholds):
+        style = MODEL_STYLES.get(name, _EXTRA_STYLES[i % len(_EXTRA_STYLES)])
+        p = compared[name].to_numpy()
+
+        # The yes/no decision at the model's own threshold (as in compute_metrics)
+        flagged = p >= thresholds[name]
+        sensitivity = (flagged & (y == 1)).sum() / (y == 1).sum()
+        false_positive_rate = (flagged & (y == 0)).sum() / (y == 0).sum()
+        precision = (flagged & (y == 1)).sum() / max(flagged.sum(), 1)
+
+        # Left: ROC curve (sensitivity against 1 - specificity) and its AUC
+        fpr, tpr, _ = roc_curve(y, p)
+        ax_roc.plot(fpr, tpr, lw=2, **style, label=f"{name} (AUC {roc_auc_score(y, p):.3f})")
+        ax_roc.plot(false_positive_rate, sensitivity, "o", ms=8, color=style["color"],
+                    markeredgecolor="white", markeredgewidth=2, zorder=3)
+
+        # Right: precision-recall curve and its average precision (the area under it)
+        prec, rec, _ = precision_recall_curve(y, p)
+        ax_pr.plot(rec, prec, lw=2, **style, label=f"{name} (AP {average_precision_score(y, p):.3f})",
+                   drawstyle="steps-post")
+        ax_pr.plot(sensitivity, precision, "o", ms=8, color=style["color"],
+                   markeredgecolor="white", markeredgewidth=2, zorder=3)
+
+    # Random guessing: the diagonal (ROC), and the share of depressed participants (precision-recall)
+    ax_roc.plot([0, 1], [0, 1], color=_AXIS, lw=1, linestyle="--", label="Random guessing")
+    ax_pr.axhline(share_depressed, color=_AXIS, lw=1, linestyle="--",
+                  label=f"Random guessing ({share_depressed:.1%})")
+
+    ax_roc.set(xlabel="1 − specificity (false positive rate)", ylabel="Sensitivity (true positive rate)",
+               title="ROC curve")
+    ax_pr.set(xlabel="Sensitivity (recall)", ylabel="Precision", title="Precision–recall curve")
+
+    for ax in (ax_roc, ax_pr):
+        ax.set_xlim(0, 1)
+        ax.set_ylim(0, 1.02)
+        ax.grid(color=_GRID, linewidth=0.8)
+        ax.set_axisbelow(True)
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        for side in ("left", "bottom"):
+            ax.spines[side].set_color(_AXIS)
+        ax.tick_params(colors=_INK_SECONDARY, labelsize=9)
+        ax.xaxis.label.set_color(_INK_SECONDARY)
+        ax.yaxis.label.set_color(_INK_SECONDARY)
+        ax.title.set_color(_INK)
+        # ROC: the empty lower right; precision-recall: the empty upper right (above the curves)
+        ax.legend(loc="lower right" if ax is ax_roc else "upper right", fontsize=9, frameon=False,
+                  labelcolor=_INK, handlelength=3)
+
+    n, n_dep = len(y), int(y.sum())
+    fig.suptitle(title or "ROC and precision–recall curves", color=_INK, fontsize=12)
+    fig.text(0.5, 0.01, f"{n:,} participants, of whom {n_dep} depressed. Dots: each model's own threshold "
+             "(chosen on its validation data).", ha="center", color=_INK_SECONDARY, fontsize=9)
+    fig.tight_layout(rect=(0, 0.04, 1, 0.97))
+
+    if save_path is not None:
+        fig.savefig(save_path, dpi=200, bbox_inches="tight")
+    return fig
