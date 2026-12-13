@@ -1,5 +1,5 @@
 {
-  "model": "Feedforward network (5 x 500, sigmoid), with missing indicators (V2)",
+  "model": "Feedforward network (5 x 500, sigmoid), with missing indicators",
   "data": {
     "n_train": 16548,
     "n_val": 4137,
