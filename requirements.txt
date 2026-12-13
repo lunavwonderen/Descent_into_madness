@@ -15,6 +15,10 @@ tqdm
 # (no extra packages: uses numpy, pandas, torch, scikit-learn, scipy above)
 
 
+# For LLM comparison
+anthropic  # Claude API
+python-dotenv  # reads the API key from the .env file
+
 # For SHAP analysis
 shap        # permutation SHAP explainer and plots
 matplotlib  # figures (beeswarm and dependence plots)
