@@ -3,7 +3,7 @@
   "data": {
     "n_train": 16548,
     "n_val": 4137,
-    "test_evaluated": false
+    "test_evaluated": true
   },
   "training": {
     "seed": 0,
@@ -28,6 +28,12 @@
     "sensitivity": 0.4789915966386555,
     "precision": 0.5074183976261127,
     "F1": 0.49279538904899134
+  },
+  "test_metrics": {
+    "AUC": 0.8484144943721162,
+    "sensitivity": 0.4324853228962818,
+    "precision": 0.5068807339449541,
+    "F1": 0.46673706441393875
   },
   "columns": {
     "x_cont": [
