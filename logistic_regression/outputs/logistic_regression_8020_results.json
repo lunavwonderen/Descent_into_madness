@@ -1,13 +1,19 @@
 {
   "model": "Logistic regression (no regularisation), with missing indicators",
-  "threshold": 0.20123158160213642,
+  "threshold": 0.19294977053875667,
   "validation_metrics": {
-    "AUC": 0.8546433388170083,
-    "sensitivity": 0.5602240896358543,
-    "precision": 0.42016806722689076,
-    "F1": 0.4801920768307323
+    "AUC": 0.8547996976568404,
+    "sensitivity": 0.5714285714285714,
+    "precision": 0.4146341463414634,
+    "F1": 0.48056537102473496
   },
-  "test_evaluated": false,
+  "test_evaluated": true,
+  "test_metrics": {
+    "AUC": 0.8277689232281698,
+    "sensitivity": 0.5283757338551859,
+    "precision": 0.41347626339969373,
+    "F1": 0.4639175257731959
+  },
   "columns": [
     "LBXGH",
     "BPXSY3",
