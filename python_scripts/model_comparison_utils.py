@@ -10,10 +10,10 @@ and adding a model only takes one extra entry in the MODELS dictionary of the no
 The metrics are computed with compute_metrics() from training_utils.py, the same function the
 networks use in their own notebooks, so the metrics are defined in exactly the same way for every model.
 
-    load_inputs(models)                               every model's predictions, threshold and saved metrics
+    load_inputs(models, split)                        every model's predictions, threshold and saved metrics
     select_common(predictions)                        the participants in every model's file, in one table
     metrics_table(compared, thresholds)               AUC, sensitivity, precision and F1 per model
-    check_saved_metrics(predictions, thresholds, ...) recomputed metrics equal the saved validation metrics
+    check_saved_metrics(predictions, thresholds, ...) recomputed metrics equal the saved metrics (val or test)
     bootstrap(compared, thresholds, n_draws, seed)    the metrics on resampled participants (paired)
     confidence_intervals(boot, point, level)          95% intervals per model and per difference
     plot_roc_pr(compared, thresholds, ...)            ROC and precision-recall curves, side by side
@@ -31,26 +31,35 @@ from sklearn.metrics import average_precision_score, precision_recall_curve, roc
 from training_utils import compute_metrics   # the same metric function the networks use
 
 
-def load_inputs(models: dict):
+# Which saved metrics in a model's _results.json belong to which prediction files
+SAVED_METRICS_KEY = {"val": "validation_metrics", "test": "test_metrics"}
+SPLIT_NAME = {"val": "validation", "test": "test"}
+
+
+def load_inputs(models: dict, split: str = "val"):
     """Read every model's predictions and threshold file once.
 
     Args:
         models:  {model name: {"predictions": path to the predictions CSV,
                                "threshold":   path to the JSON file with "threshold"}}.
+        split:   which data the prediction files contain: "val" (validation) or "test" (2013–2014).
+                 Decides which saved metrics are read for the check in check_saved_metrics().
+                 The threshold is the same either way: always the one chosen on validation.
 
     Returns:
         predictions:    {model name: table with SEQN, depressed, probability}.
         thresholds:     {model name: threshold chosen on that model's validation data}.
-        saved_metrics:  {model name: the validation metrics saved in its JSON file, or None if it has none
-                         (only the networks' _results.json have them)}.
+        saved_metrics:  {model name: the metrics of this split saved in its JSON file, or None if it has none
+                         (the LLM's threshold file has no saved metrics)}.
     """
+    assert split in SAVED_METRICS_KEY, f"split must be 'val' or 'test', not {split!r}"
     predictions, thresholds, saved_metrics = {}, {}, {}
     for name, files in models.items():
         predictions[name] = pd.read_csv(Path(files["predictions"]))
         with open(Path(files["threshold"])) as f:
             saved = json.load(f)
         thresholds[name] = saved["threshold"]
-        saved_metrics[name] = saved.get("validation_metrics")
+        saved_metrics[name] = saved.get(SAVED_METRICS_KEY[split])
     return predictions, thresholds, saved_metrics
 
 
@@ -96,8 +105,9 @@ def metrics_table(compared: pd.DataFrame, thresholds: dict) -> pd.DataFrame:
     return pd.DataFrame(rows).T
 
 
-def check_saved_metrics(predictions: dict, thresholds: dict, saved_metrics: dict, compared: pd.DataFrame) -> None:
-    """Check that the metrics on a model's whole predictions file equal the validation metrics it saved.
+def check_saved_metrics(predictions: dict, thresholds: dict, saved_metrics: dict, compared: pd.DataFrame,
+                        split: str = "val") -> None:
+    """Check that the metrics on a model's whole predictions file equal the metrics it saved for that split.
 
     If they do, the predictions, the threshold and compute_metrics() are used correctly. Models without
     saved metrics (the LLM) are skipped.
@@ -110,23 +120,26 @@ def check_saved_metrics(predictions: dict, thresholds: dict, saved_metrics: dict
     Args:
         predictions:    {model name: table with SEQN, depressed, probability} (from load_inputs()).
         thresholds:     {model name: threshold} (from load_inputs()).
-        saved_metrics:  {model name: saved validation metrics, or None} (from load_inputs()).
+        saved_metrics:  {model name: saved metrics of this split, or None} (from load_inputs()).
         compared:       the compared participants (from select_common()).
+        split:          "val" or "test": the same split as given to load_inputs() (only used in the messages).
     """
+    split_name = SPLIT_NAME[split]
     for name, saved in saved_metrics.items():
         if saved is None:
+            print(f"{name}: no saved {split_name} metrics, not checked")
             continue
         pred = predictions[name]
         recomputed = compute_metrics(pred["depressed"], pred["probability"], thresholds[name])
 
         assert abs(recomputed["AUC"] - saved["AUC"]) < 1e-6, \
-            f"{name}: AUC {recomputed['AUC']} differs from saved {saved['AUC']}"
+            f"{name}: AUC {recomputed['AUC']} differs from saved {split_name} AUC {saved['AUC']}"
         if all(abs(recomputed[m] - saved[m]) < 1e-6 for m in saved):
-            print(f"{name}: metrics on all {len(pred):,} participants equal the saved validation metrics")
+            print(f"{name}: metrics on all {len(pred):,} participants equal the saved {split_name} metrics")
         else:
             at_threshold = pred[(pred["probability"] - thresholds[name]).abs() < 1e-6]
-            assert len(at_threshold) > 0, f"{name}: recomputed {recomputed} differ from saved {saved}"
-            print(f"{name}: AUC equals the saved validation AUC; sensitivity, precision and F1 differ slightly, "
+            assert len(at_threshold) > 0, f"{name}: recomputed {recomputed} differ from saved {split_name} {saved}"
+            print(f"{name}: AUC equals the saved {split_name} AUC; sensitivity, precision and F1 differ slightly, "
                   f"because {len(at_threshold)} participant(s) lie at the threshold "
                   f"(SEQN {', '.join(map(str, at_threshold['SEQN']))}; rounding). "
                   f"In the compared sample: {at_threshold['SEQN'].isin(compared['SEQN']).sum()}")
