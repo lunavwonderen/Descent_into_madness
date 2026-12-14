@@ -1,0 +1,11 @@
+{
+  "model": "claude-haiku-5-5",
+  "threshold": 0.25,
+  "auc": 0.8033,
+  "sensitivity": 0.5102,
+  "precision": 0.3205,
+  "f1": 0.3937,
+  "n_participants": 1000,
+  "cost_usd": 0.263,
+  "seconds_per_prediction": 0.51
+}
