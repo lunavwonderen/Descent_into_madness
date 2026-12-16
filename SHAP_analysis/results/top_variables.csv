@@ -1,0 +1,16 @@
+rank,Feedforward: variable,Feedforward: description,Feedforward: share,FT-Transformer: variable,FT-Transformer: description,FT-Transformer: share
+1,HSD010,General health condition,0.048,HSD010,General health condition,0.058
+2,DBQ700,How healthy is the diet,0.041,HUQ010,General health condition,0.033
+3,HUQ010,General health condition,0.037,PFQ057,Experience confusion/memory problems,0.027
+4,KIQ480,How many times urinate in night?,0.025,DBQ700,How healthy is the diet,0.025
+5,PFQ057,Experience confusion/memory problems,0.025,KIQ044,Urinated before reaching the toilet,0.023
+6,KIQ044,Urinated before reaching the toilet,0.025,RIAGENDR,Gender,0.022
+7,HSQ510,SP have stomach or intestinal illness?,0.024,HSQ510,SP have stomach or intestinal illness?,0.022
+8,RIDAGEYR,Age at Screening Adjudicated - Recode,0.021,MCQ080,Doctor ever said you were overweight,0.021
+9,HUQ090,Seen mental health professional /past yr,0.02,OCD150,Type of work done last week,0.019
+10,OCD150,Type of work done last week,0.02,DMDMARTL,Marital Status,0.019
+11,PFQ049,Limitations keeping you from working,0.019,PFQ049,Limitations keeping you from working,0.018
+12,PFQ051,Limited in amount of work you can do,0.018,HUQ090,Seen mental health professional /past yr,0.018
+13,KIQ005,How often have urinary leakage,0.017,HUQ020,Health now compared with 1 year ago,0.017
+14,RIAGENDR,Gender,0.017,KIQ005,How often have urinary leakage,0.017
+15,WHQ150,Age when heaviest weight,0.017,URXCRS,"Creatinine, urine (umol/L)",0.016
