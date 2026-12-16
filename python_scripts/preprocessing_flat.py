@@ -22,25 +22,11 @@ FT-Transformer/ft_transformer_from_repo.ipynb.
     apply_preprocessing(df, params)               apply them to any part (train, val or test)
 """
 
-import json
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 
-# --- Variable lists, written by the data cleaning notebook --------------------------------------
-# The path is relative to this file (python_scripts/ -> repository root -> metadata/), so it
-# works from any notebook folder.
-_META_DIR = Path(__file__).resolve().parent.parent / "metadata"
-with open(_META_DIR / "variable_types.json") as f:
-    _var_types = json.load(f)
-
-cont_cols = _var_types["numeric_vars"]       # 55 continuous variables
-cat_cols = _var_types["categorical_vars"]    # 90 categorical variables
-
-# Blood metals: in 2013–2014 measured in a random half-sample only, so their missingness
-# is unrelated to depression and far more common in the test set. They get no indicator.
-INDICATOR_EXCLUDE = ["LBXBCD", "LBXBPB", "LBXTHG"]
+# Continuous/categorical variables and the indicator exclusions, shared by all models
+from variable_definitions import INDICATOR_EXCLUDE, cat_cols, cont_cols
 
 
 def fit_preprocessing(train_df: pd.DataFrame, add_indicators: bool = True) -> dict:

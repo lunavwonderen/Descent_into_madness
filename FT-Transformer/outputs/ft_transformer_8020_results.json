@@ -1,30 +1,26 @@
 {
   "model": "FT-Transformer (rtdl_revisiting_models), default settings",
   "data": {
-    "train": "2005-2012 training part",
     "n_train": 16548,
-    "validation": "2005-2012 validation set",
     "n_val": 4137,
-    "test_evaluated": false
+    "test_evaluated": true
   },
   "training": {
     "seed": 0,
     "batch_size": 256,
     "patience": 16,
-    "optimizer": "AdamW, lr=1e-4, weight_decay=1e-5 (make_default_optimizer)",
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
     "best_epoch": 5,
+    "best_val_auc": 0.8764201977087132,
     "stopped_after_epoch": 21
   },
-  "preprocessing": {
-    "continuous": "median imputation + standardisation, fitted on the training part",
-    "categorical": "codes -> row numbers; missing (and codes unseen in training) = own row",
-    "missing_indicators": "continuous variables with any missing value in training",
-    "indicator_exclude": [
-      "LBXBCD",
-      "LBXBPB",
-      "LBXTHG"
-    ],
-    "n_indicators": 50
+  "environment": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2"
   },
   "threshold": 0.32469189167022705,
   "validation_metrics": {
@@ -32,6 +28,12 @@
     "sensitivity": 0.4789915966386555,
     "precision": 0.5074183976261127,
     "F1": 0.49279538904899134
+  },
+  "test_metrics": {
+    "AUC": 0.8484144943721162,
+    "sensitivity": 0.4324853228962818,
+    "precision": 0.5068807339449541,
+    "F1": 0.46673706441393875
   },
   "columns": {
     "x_cont": [
@@ -233,5 +235,21 @@
       "BMXWAIST_missing",
       "BMXLEG_missing"
     ]
+  },
+  "preprocessing": {
+    "continuous": "median imputation + standardisation, fitted on the training part",
+    "categorical": "codes -> row numbers; missing (and codes unseen in training) = own row",
+    "missing_indicators": "continuous variables with any missing value in training",
+    "indicator_exclude": [
+      "LBXBCD",
+      "LBXBPB",
+      "LBXTHG"
+    ],
+    "n_indicators": 50
+  },
+  "fit_check": {
+    "train_auc": 0.8733850609711421,
+    "val_auc": 0.8764201977087132,
+    "gap": -0.0030351367375710536
   }
 }

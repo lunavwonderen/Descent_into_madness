@@ -15,9 +15,8 @@ venv/
 ## regenerated with python_scripts/01_download_nhanes.ipynb (or taken from the shared drive).
 data/
 
-# Model outputs: ignored, except the small results files with the model scores
-**/outputs/*
-!**/outputs/*_results.json
+# For API:  Contains the Anthropic API key. Secret: never share or commit it.
+.env
 
 # Jupyter
 ## Automatic backup copies of notebooks, created when a notebook is opened
