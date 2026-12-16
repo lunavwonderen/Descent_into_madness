@@ -1,0 +1,19 @@
+{
+  "ranking_agreement": {
+    "spearman": 0.8119733230728651,
+    "top_10_overlap": 0.7
+  },
+  "interaction": {
+    "interaction_share_Feedforward": 0.04145447993810405,
+    "interaction_share_FT-Transformer": 0.033943068558989674,
+    "difference (b - a)": -0.007511411379114374,
+    "95% CI": [
+      -0.012427954370560372,
+      -0.002298815395068559
+    ]
+  },
+  "stability_top10": {
+    "feedforward": 1.0,
+    "ft_transformer": 0.9
+  }
+}
