@@ -56,7 +56,6 @@ To run Jupyter notebooks in VS Code, select `.venv` as the kernel (Select Kernel
   - `timing_gpu.ipynb` estimates the training time on a Colab GPU, to check that the full experiment is feasible.
   - `outputs/` holds its results file (`_results.json`) and predictions.
 - `SHAP_analysis/` holds `shap_analysis.ipynb`, which explains what the feedforward network and the FT-Transformer rely on (SHAP; Lundberg & Lee, 2017) and compares the two models' explanations.
-- `figures/` holds the scripts that draw the architecture figure of the FT-Transformer.
 - `metadata/` holds small reference files: the paper's variable list, the lookup of which NHANES file contains each variable per cycle, the dropped variables with reasons, the lists of continuous/categorical variables (`variable_types.json`), and the cross-validation folds (`cv_splits.csv`).
 - `DATA_CLEANING.md` documents all data cleaning decisions and how to use the final datasets. **Read this before building the models.**
 - `.gitignore` excludes Python cache files, virtual environments, the `data/` directory, the `.env` file with the API key, and system files.
