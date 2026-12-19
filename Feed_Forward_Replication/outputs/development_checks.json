@@ -1,0 +1,63 @@
+{
+  "device": "cpu",
+  "saturation": {
+    "gaussian": [
+      0.6849210858345032,
+      0.7635055780410767,
+      0.7700432538986206,
+      0.752572774887085,
+      0.756399929523468
+    ],
+    "xavier": [
+      0.00010043509973911569,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "runs": [
+    {
+      "init": "gaussian",
+      "optimizer": "L-BFGS (full batch)",
+      "lr": null,
+      "best_epoch": 39,
+      "val_auc": 0.7293598921049901
+    },
+    {
+      "init": "xavier",
+      "optimizer": "L-BFGS (full batch)",
+      "lr": null,
+      "best_epoch": 47,
+      "val_auc": 0.8677734056585598
+    },
+    {
+      "init": "gaussian",
+      "optimizer": "AdamW (mini-batches)",
+      "lr": 0.0001,
+      "best_epoch": 653,
+      "val_auc": 0.7322543832347753
+    },
+    {
+      "init": "gaussian",
+      "optimizer": "AdamW (mini-batches)",
+      "lr": 0.001,
+      "best_epoch": 333,
+      "val_auc": 0.7665592162791043
+    },
+    {
+      "init": "xavier",
+      "optimizer": "AdamW (mini-batches)",
+      "lr": 0.0001,
+      "best_epoch": 16,
+      "val_auc": 0.8680279519215094
+    },
+    {
+      "init": "xavier",
+      "optimizer": "AdamW (mini-batches)",
+      "lr": 0.001,
+      "best_epoch": 5,
+      "val_auc": 0.8678071228491397
+    }
+  ]
+}
