@@ -1,26 +1,27 @@
+# Versions are pinned to those used on Google Colab (Python 3.13), where the final
+# results were run.
+
 # Data Processing
-numpy
-pandas
-lxml # to read tables from a web page
-ipykernel  # to run Jupyter notebooks on .venv
-scikit-learn  # splitting, imputation, scaling, logistic regression
-nbformat  # to run the data cleaning notebook from the final notebook
+numpy==2.4.6
+pandas==3.1.2  # the .pkl data files need pandas 3 (Python 3.11 or newer)
+lxml==6.2.1  # to read tables from a web page
+ipykernel==6.17.1  # to run Jupyter notebooks on .venv
+scikit-learn==1.6.1  # splitting, imputation, scaling, logistic regression
+nbformat==5.11.1  # to run the data cleaning notebook from the final notebook
 
 # For FT-Transformer code
-rtdl_revisiting_models # package for FT Model
-torch # PyTorch: building networks
-scipy
-tqdm
+rtdl_revisiting_models==0.0.2  # package for FT Model
+torch==2.14.1  # PyTorch: building networks
+scipy==1.16.3
+tqdm==4.67.3
 
 # For Feed Forward Replication Network
 # (no extra packages: uses numpy, pandas, torch, scikit-learn, scipy above)
 
-
 # For LLM comparison
-anthropic  # Claude API
-python-dotenv  # reads the API key from the .env file
+anthropic==2.23.0  # Claude API
+python-dotenv==1.2.4  # reads the API key from the .env file
 
 # For SHAP analysis
-shap        # permutation SHAP explainer and plots
-matplotlib  # figures (beeswarm and dependence plots)
-
+shap==0.54.1  # permutation SHAP explainer and plots
+matplotlib==3.10.0  # figures (beeswarm and dependence plots, architecture figure)
