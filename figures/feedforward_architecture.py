@@ -1,7 +1,7 @@
 """Architecture figure of the feedforward network as used in this project.
 
 Run from VS Code (or: python feedforward_architecture.py).
-Saves feedforward_architecture.png and .pdf next to this script, then shows the figure.
+Saves feedforward_architecture.png next to this script, then shows the figure.
 Only needs matplotlib.
 
 Laid out left to right, with the same colours as the FT-Transformer figure (blue = continuous
@@ -157,7 +157,6 @@ def main():
 
     out_dir = Path(__file__).resolve().parent
     fig.savefig(out_dir / "feedforward_architecture.png", dpi=300, bbox_inches="tight")
-    fig.savefig(out_dir / "feedforward_architecture.pdf", bbox_inches="tight")
     print("Saved:", out_dir / "feedforward_architecture.png")
     plt.show()
 
